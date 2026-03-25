@@ -1,0 +1,27 @@
+---
+school: "LMUCOM"
+fit_score: ?
+last_updated: 2026-03-22
+status: "active"
+---
+
+# LMUCOM
+
+**Fit score:** ?/10
+
+## Key Data Points
+
+- Recommended for application [1]
+
+## Sources
+
+- [[sources/reddit/r-premed/school-list-as-an-orm-ca-asian-resident-with-terrible-ugpa|School list as an ORM CA Asian Resident with terrible uGPA]]
+
+## Update — 2026-03-22
+
+**Fit score:** ?/10
+
+- Recommended DO school [1]
+
+**Sources:**
+- [[sources/reddit/r-premed/school-list-as-an-orm-ca-asian-resident-with-terrible-ugpa|School list as an ORM CA Asian Resident with terrible uGPA]]

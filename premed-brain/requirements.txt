@@ -1,0 +1,19 @@
+# PreMed Brain Research Pipeline Dependencies
+
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pyyaml>=6.0
+
+# YouTube transcript fetching (yt-dlp installed via Homebrew)
+# Install yt-dlp separately: brew install yt-dlp
+
+# PDF processing
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+
+# Optional: For better JSON handling
+# None needed — stdlib json is sufficient
+
+# Development / testing
+# pytest>=7.4.0  # Uncomment if adding tests

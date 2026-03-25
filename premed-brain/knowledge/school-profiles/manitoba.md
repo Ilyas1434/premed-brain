@@ -1,0 +1,19 @@
+---
+school: "Manitoba"
+fit_score: ?
+last_updated: 2026-03-20
+status: "active"
+---
+
+# Manitoba
+
+**Fit score:** ?/10
+
+## Key Data Points
+
+- Manitoba's minimum MCAT score is 512+ [2].
+
+## Sources
+
+- [[sources/reddit/r-premed/how-hard-would-it-be-for-am-american-student-to-get-into-a-canadian-md-school|How hard would it be for am American student to get into a Canadian md school?]]
+- [[sources/reddit/r-mcat/mcat-and-gpa-grid-for-acceptance-rate-to-canadian-medical-schools-2016-2017-prob|MCAT and GPA Grid for Acceptance Rate to Canadian Medical Schools, 2016-2017 (probably)]]

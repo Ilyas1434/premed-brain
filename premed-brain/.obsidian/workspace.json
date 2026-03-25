@@ -1,0 +1,257 @@
+{
+  "main": {
+    "id": "f7a39843761fce73",
+    "type": "split",
+    "children": [
+      {
+        "id": "3ed697ae62d64404",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e0d436b631459b22",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "advisor/reports/mcat-master-plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "mcat-master-plan"
+            }
+          },
+          {
+            "id": "15c3b12b010a6cc1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "advisor/reports/mcat-master-plan.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "mcat-master-plan"
+            }
+          },
+          {
+            "id": "34a9a06e3fbc710d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AUTOMATION_STATUS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AUTOMATION_STATUS"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "509d3a5c566260e4",
+    "type": "split",
+    "children": [
+      {
+        "id": "6b4f28b95cd49647",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20ef0e761a9a6e9b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "78a814118fa6b8b4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a181283c108ed284",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f04392de63a9315f",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e107018fb9390a1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1f316578c77de1d0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "sources/reddit/r-mcat/how-i-got-524-as-an-esl.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for how-i-got-524-as-an-esl"
+            }
+          },
+          {
+            "id": "1a289eac56cdfa13",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "sources/reddit/r-mcat/how-i-got-524-as-an-esl.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from how-i-got-524-as-an-esl"
+            }
+          },
+          {
+            "id": "1c04de6b6b14a5d0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7833c9bfa41fe774",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "63b42b7e60bac342",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "sources/reddit/r-mcat/how-i-got-524-as-an-esl.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of how-i-got-524-as-an-esl"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "34a9a06e3fbc710d",
+  "lastOpenFiles": [
+    "sources/reddit/r-premed/how-to-form-myself-into-a-standout-applicant.md",
+    "sources/reddit/r-premed/school-list-feedback.md",
+    "sources/reddit/r-premed/school-list-help-plz-ily-509-394.md",
+    "sources/reddit/r-premed/looking-for-advice-on-ecs.md",
+    "sources/reddit/r-premed/old-but-gold-interview-advice-from-the-sdn-vaults-must-read-for-current-applican.md",
+    "sources/reddit/r-premed/some-freshmen-premeds-are-insufferable.md",
+    "sources/reddit/r-premed/advice-on-postbac-or-get-clinical-experience.md",
+    "sources/reddit/r-premed/need-advice-regarding-getting-clinical-experience-with-current-job.md",
+    "sources/reddit/r-premed/advice-about-clinical-experiences-during-school.md",
+    "sources/reddit/r-premed/advice-on-getting-all-of-clinical-experience-starting-in-december.md",
+    "sources/reddit/r-premed/any-advice-for-duel-enrollment-pre-med-students.md",
+    "sources/reddit/r-premed/help-pre-med-student-who-needs-advice-on-verto-case-case-western-reserve-univers.md",
+    "sources/reddit/r-premed/pre-med-struggling-with-doubts-writing-dreams-and-family-lifemd-vs-pa-advice.md",
+    "knowledge/wellness/wellness-20260320-025720.md",
+    "sources/reddit/r-premed/anybody-else-about-to-self-combust-while-trying-to-study-for-the-mcat-and-workin.md",
+    "knowledge/socialjustice/socialjustice-20260321-102604.md",
+    "knowledge/acceptance/acceptance-20260322-050721.md",
+    "knowledge/academic-medicine/academic-medicine-20260321-100700.md",
+    "advisor/reports/mcat-master-plan.md",
+    "sources/reddit/r-medicalschool/matched-psychiatry-applicants-what-did-your-application-look-like-in-terms-of-ex.md",
+    "sources/reddit/r-medicalschool/is-it-weird-to-follow-your-future-co-residents-on-instagram.md",
+    "sources/reddit/r-mcat/37-day-mcat-plan-advice.md",
+    "sources/reddit/r-premed/schools-with-true-pf-clinicals-clerkships.md",
+    "sources/reddit/r-premed/reapplicant-524-40-school-list.md",
+    "sources/articles/blogs/med-school-insiders-blog/5-doctor-specialties-with-the-most-burnout.md",
+    "sources/articles/blogs/med-school-insiders-blog/2026-tmdsas-secondary-application-guide.md",
+    "knowledge/classification-of-hospice-volunteering-a",
+    "_system/dedup.db-journal",
+    "sources/youtube/_channels/uworld",
+    "MSAR002 - MSAR Premed Course Requirements-1.pdf",
+    "sources/youtube/_channels/harvard-business-review",
+    "sources/youtube/_channels/doctor-shaene",
+    "sources/youtube/_channels/the-glaucomfleckens",
+    "sources/youtube/_channels/andrew-lacivita",
+    "pptx-posters/assets/poster_html_template.html",
+    "pptx-posters/references",
+    "Untitled 1.canvas",
+    "Untitled.canvas"
+  ]
+}

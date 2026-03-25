@@ -1,0 +1,64 @@
+{
+  "layout": {
+    "left_column_width": 280,
+    "right_column_width": 320,
+    "center_column": "flex"
+  },
+  "section_weights": {
+    "narrative_hub": 1.0,
+    "readiness_matrix": 1.0,
+    "dynamic_focus": 1.0,
+    "hours_tracker": 1.0,
+    "school_intel": 0.5,
+    "curiosity_engine": 0.5
+  },
+  "dormant_threshold_days": 30,
+  "focus_boost_multiplier": 2.0,
+  "recency_weights": {
+    "today": 3.0,
+    "this_week": 2.0,
+    "older": 1.0
+  },
+  "topic_section_map": {
+    "clinical": "hours_tracker",
+    "volunteer": "hours_tracker",
+    "shadowing": "hours_tracker",
+    "research": "hours_tracker",
+    "mcat": "mcat_command",
+    "mcat-prep": "mcat_command",
+    "personal-statement": "narrative_hub",
+    "narrative": "narrative_hub",
+    "school-list": "school_intel",
+    "school-profiles": "school_intel",
+    "interview": "interview_prep",
+    "mmi": "interview_prep",
+    "secondaries": "secondaries_tracker"
+  },
+  "emergent_sections": {
+    "mcat_command": { "enabled": false, "trigger": "mcat in focus_topics" },
+    "secondaries_tracker": { "enabled": false, "trigger": "application phase" },
+    "interview_prep": { "enabled": false, "trigger": "interview season" }
+  },
+  "theme": {
+    "bg": "#0a0f1a",
+    "card_bg": "#111827",
+    "card_border": "#1e293b",
+    "accent_green": "#10b981",
+    "accent_amber": "#f59e0b",
+    "accent_red": "#ef4444",
+    "accent_blue": "#3b82f6",
+    "text_primary": "#e2e8f0",
+    "text_secondary": "#94a3b8",
+    "font_mono": "'JetBrains Mono', 'Fira Code', 'SF Mono', monospace",
+    "font_sans": "'Inter', -apple-system, system-ui, sans-serif"
+  },
+  "live_feed": {
+    "max_entries": 200,
+    "tail_lines": 50,
+    "log_files": [
+      "_system/harvester-stdout.log",
+      "_system/processor-stdout.log"
+    ]
+  },
+  "last_weights_update": "2026-03-19T21:30:00Z"
+}

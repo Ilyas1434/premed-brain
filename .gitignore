@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.production
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+logs/
+premed-brain/_system/*.log
+premed-brain/_system/*.tsv
+
+# API Keys & Secrets
+.env
+.envrc
+*.key
+*credentials*
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Personal data (if you don't want to share)
+# Uncomment these if you want to keep your personal info private:
+# premed-brain/me/profile.md
+# premed-brain/me/narrative-themes.md
+# premed-brain/me/school-list.md
+# premed-brain/me/network.md
+# premed-brain/me/hours-log.json
+# premed-brain/advisor/sessions/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# MCAT Tracker build
+mcat-tracker/.next/
+mcat-tracker/out/
+mcat-tracker/.env.local
+
+# Claude Code artifacts
+.claude/

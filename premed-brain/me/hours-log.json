@@ -1,0 +1,57 @@
+{
+  "entries": [],
+  "totals": {
+    "clinical": 80,
+    "research": 400,
+    "volunteering": 120,
+    "shadowing": 24,
+    "leadership": 0,
+    "teaching": 0,
+    "other": 0
+  },
+  "activities": {
+    "research": [
+      {
+        "name": "VUMC Neurology Research",
+        "organization": "Vanderbilt University Medical Center",
+        "supervisor": "",
+        "supervisor_email": "",
+        "start_date": "",
+        "end_date": "",
+        "total_hours": 400,
+        "description": "PPMI neuroimaging datasets, MRIQC quality control, Puppeteer automation for MRI assessment",
+        "most_meaningful": true
+      }
+    ],
+    "leadership": [
+      {
+        "name": "SaveSpots NFP",
+        "organization": "SaveSpots",
+        "supervisor": "",
+        "supervisor_email": "",
+        "start_date": "",
+        "end_date": "",
+        "total_hours": 0,
+        "description": "Founded harm reduction nonprofit distributing Narcan through community SaveBoxes in high-risk Chicago locations",
+        "most_meaningful": true
+      },
+      {
+        "name": "End No Sleep - Technical Director",
+        "organization": "End No Sleep",
+        "supervisor": "",
+        "supervisor_email": "",
+        "start_date": "",
+        "end_date": "",
+        "total_hours": 0,
+        "description": "Built WhatsApp chatbot via Twilio for sleep education in underserved populations",
+        "most_meaningful": false
+      }
+    ],
+    "clinical": [],
+    "volunteering": [],
+    "shadowing": [],
+    "teaching": [],
+    "other": []
+  },
+  "last_updated": "2026-03-19T21:30:00Z"
+}

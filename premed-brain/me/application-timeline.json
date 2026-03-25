@@ -1,0 +1,204 @@
+{
+  "cycle_year": 2028,
+  "amcas_submission_date": "2028-06-15T00:00:00+00:00",
+  "generated_date": "2026-03-19T23:22:25.560215+00:00",
+  "milestones": [
+    {
+      "name": "Begin Clinical Work",
+      "date": "2026-06-26T00:00:00+00:00",
+      "category": "clinical",
+      "priority": "CRITICAL",
+      "dependencies": [],
+      "description": "Start accumulating patient-facing clinical hours (250+ for T40, 300+ for T20)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Research Ongoing",
+      "date": "2026-06-26T00:00:00+00:00",
+      "category": "research",
+      "priority": "HIGH",
+      "dependencies": [],
+      "description": "Continue VUMC neurology lab work, aim for poster or publication",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Complete Prerequisites",
+      "date": "2026-10-24T00:00:00+00:00",
+      "category": "academics",
+      "priority": "CRITICAL",
+      "dependencies": [],
+      "description": "Finish all required coursework (bio, chem, physics, biochem, stats)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Begin MCAT Prep Research",
+      "date": "2026-12-23T00:00:00+00:00",
+      "category": "mcat",
+      "priority": "HIGH",
+      "dependencies": [],
+      "description": "Research MCAT study strategies, review knowledge base guides, plan study schedule",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "MCAT Study Begins",
+      "date": "2027-03-23T00:00:00+00:00",
+      "category": "mcat",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "Begin MCAT Prep Research"
+      ],
+      "description": "Start intensive MCAT study (3-6 months before test date)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Register for MCAT",
+      "date": "2027-04-22T00:00:00+00:00",
+      "category": "mcat",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "MCAT Study Begins"
+      ],
+      "description": "Register for MCAT test date (typically 12 months before submission)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Take MCAT",
+      "date": "2027-06-21T00:00:00+00:00",
+      "category": "mcat",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "Register for MCAT",
+        "MCAT Study Begins"
+      ],
+      "description": "Take MCAT (scores released ~1 month later)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Request Letters of Recommendation",
+      "date": "2027-07-21T00:00:00+00:00",
+      "category": "letters",
+      "priority": "CRITICAL",
+      "dependencies": [],
+      "description": "Ask 3-5 letter writers (professors, PI, clinical supervisors) - give 2+ months notice",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Finalize School List",
+      "date": "2027-10-19T00:00:00+00:00",
+      "category": "school-list",
+      "priority": "HIGH",
+      "dependencies": [
+        "Take MCAT"
+      ],
+      "description": "Build final school list (15-25 schools: reach, target, safety)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Draft Personal Statement",
+      "date": "2027-10-19T00:00:00+00:00",
+      "category": "essays",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "Begin Clinical Work"
+      ],
+      "description": "Write and revise personal statement (5250 characters)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Complete Work/Activities Section",
+      "date": "2027-12-18T00:00:00+00:00",
+      "category": "essays",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "Begin Clinical Work"
+      ],
+      "description": "Write 15 activity descriptions (700 chars each, 3 Most Meaningful at 1325 chars)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Finalize Personal Statement",
+      "date": "2028-02-16T00:00:00+00:00",
+      "category": "essays",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "Draft Personal Statement"
+      ],
+      "description": "Final revisions, get feedback from advisors/mentors",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Submit AMCAS Application",
+      "date": "2028-06-15T00:00:00+00:00",
+      "category": "application",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "Finalize Personal Statement",
+        "Complete Work/Activities Section",
+        "Request Letters of Recommendation"
+      ],
+      "description": "Submit primary application (AMCAS opens early June, submit ASAP for rolling admissions)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "AMCAS Verification",
+      "date": "2028-06-30T00:00:00+00:00",
+      "category": "application",
+      "priority": "HIGH",
+      "dependencies": [
+        "Submit AMCAS Application"
+      ],
+      "description": "Wait for AMCAS verification (2-6 weeks)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Complete Secondary Applications",
+      "date": "2028-07-15T00:00:00+00:00",
+      "category": "essays",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "AMCAS Verification"
+      ],
+      "description": "Submit secondaries within 2 weeks of receiving them (rolling basis)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Interview Season",
+      "date": "2028-10-13T00:00:00+00:00",
+      "category": "interviews",
+      "priority": "CRITICAL",
+      "dependencies": [
+        "Complete Secondary Applications"
+      ],
+      "description": "Interviews from September - March (prepare answers, research schools, practice)",
+      "status": "pending",
+      "completed_date": null
+    },
+    {
+      "name": "Acceptances Begin",
+      "date": "2029-03-12T00:00:00+00:00",
+      "category": "decisions",
+      "priority": "HIGH",
+      "dependencies": [
+        "Interview Season"
+      ],
+      "description": "Rolling acceptances (October+), must respond within 2 weeks initially",
+      "status": "pending",
+      "completed_date": null
+    }
+  ]
+}

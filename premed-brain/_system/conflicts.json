@@ -1,0 +1,2880 @@
+[
+  {
+    "date": "2026-03-19T11:23:30.794898+00:00",
+    "topic": "Number of osteopathic (DO) medical schools",
+    "claim_a": "There are currently 42 osteopathic (DO) medical schools in the US.",
+    "claim_b": "According to AACOM, there are 46 osteopathic (DO) medical schools in the United States and 73 teaching locations.",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/how-many-medical-schools-are-in-the-us-2026-md-and-do-lists.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/how-many-medical-schools-are-in-the-us-2026-md-and-do-lists.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "According to AACOM, there are 46 osteopathic (DO) medical schools in the United States and 73 teaching locations.",
+      "explanation": "Claim B is verified as correct. Source B, which cites AACOM, states there are 46 osteopathic (DO) medical schools and 73 teaching locations. Claim A, stating there are 42 DO medical schools, is contradicted by this more specific and authoritative source.",
+      "practical_note": "Sameer should be aware of the current number of DO schools and teaching locations when researching potential medical schools for his applications.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T11:24:59.301997+00:00",
+    "topic": "Role of research in medical school applications",
+    "claim_a": "Research is not necessary for medical school admission.",
+    "claim_b": "For a high-stat applicant targeting T20-T40 programs, significant research is a strong asset and often implicitly expected for competitiveness.",
+    "source_a": "sources/youtube/_channels/meded-media/88-do-i-really-need-to-do-research-as-a-nontrad-premed.md",
+    "source_b": "unknown",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "For a high-stat applicant targeting T20-T40 programs, significant research is a strong asset and often implicitly expected for competitiveness.",
+      "explanation": "The knowledge base explicitly states that Sameer Ilyas is a high-achieving pre-med student targeting T20-T40 medical schools and has 'strong research experience in neuroscience'. This directly supports the idea that research is a valuable asset for such applicants.",
+      "practical_note": "Sameer should continue to highlight and build upon his existing research experience as it aligns with the expectations for competitive medical school applications.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T11:26:14.434436+00:00",
+    "topic": "The degree to which medical school admissions are truly holistic versus heavily reliant on quantitative metrics (GPA/MCAT).",
+    "claim_a": "Medical school admissions are holistic (implied by the general pre-med discourse and the emphasis on diverse experiences).",
+    "claim_b": "Medical school admissions are holistic 'but honestly not by much' (suggesting a heavy reliance on quantitative metrics despite holistic claims).",
+    "source_a": "sources/reddit/r-premed/this-being-on-my-feed.md",
+    "source_b": "sources/reddit/r-premed/this-being-on-my-feed.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base focuses on Sameer's academic profile, research, and extracurriculars, as well as information about medical specialties. It does not contain direct evidence or analysis regarding the specific balance between holistic review and quantitative metrics in medical school admissions.",
+      "practical_note": "Sameer should continue to focus on excelling in both quantitative metrics (GPA, MCAT) and demonstrating a well-rounded profile through diverse experiences, as the exact weighting remains unclear from the current evidence.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T11:27:40.235116+00:00",
+    "topic": "Necessity of Research for Competitive Medical School Admissions",
+    "claim_a": "Research is not necessary for medical school admissions, especially for non-traditional students, and clinical experience is more crucial.",
+    "claim_b": "Extracurriculars (including research) are a critical lever for admissions to 'dream med schools' and 'best programs in the country,' with depth and complexity being key. Research experience can be 'directly responsible' for acceptance to top schools like UCLA, even without publication.",
+    "source_a": "sources/youtube/_channels/meded-media/88-do-i-really-need-to-do-research-as-a-nontrad-premed.md",
+    "source_b": "sources/youtube/_channels/michael-minh-le/basic-science-vs-clinical-research-which-stand-out-more-to-adcoms.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base confirms Sameer's strong engagement in neuroscience research, which is a key component for competitive medical school admissions. However, it does not directly address the necessity of research versus clinical experience for non-traditional students or the specific impact of research on acceptance to 'dream med schools' as claimed in Source B.",
+      "practical_note": "Sameer should continue to prioritize his research experience while also seeking opportunities to gain clinical exposure to build a well-rounded application.",
+      "confidence": "MEDIUM"
+    }
+  },
+  {
+    "date": "2026-03-19T11:28:29.713087+00:00",
+    "topic": "The degree of 'holistic' review in medical school admissions",
+    "claim_a": "Med school admissions is more holistic but honestly not by much.",
+    "claim_b": "A low-stat applicant (2.8 cGPA/2.4 sGPA initially) successfully gained admission to medical school after significant academic improvement (3.88 post-bacc GPA) and persistence (multiple MCATs, gap years, proactive communication), implying that factors beyond initial raw statistics (e.g., upward trend, resilience, dedication) are heavily considered in a holistic review.",
+    "source_a": "sources/reddit/r-premed/this-being-on-my-feed.md",
+    "source_b": "sources/reddit/r-premed/i-got-the-a.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "Claim B: A low-stat applicant (2.8 cGPA/2.4 sGPA initially) successfully gained admission to medical school after significant academic improvement (3.88 post-bacc GPA) and persistence (multiple MCATs, gap years, proactive communication), implying that factors beyond initial raw statistics (e.g., upward trend, resilience, dedication) are heavily considered in a holistic review.",
+      "explanation": "Claim B provides a concrete example of an applicant overcoming low initial statistics through academic improvement, persistence, and proactive communication, which directly supports the idea that medical schools consider factors beyond raw GPA and MCAT scores. This aligns with the general understanding of 'holistic review' in medical school admissions, suggesting that while statistics are important, they are not the sole determinant.",
+      "practical_note": "Sameer should focus on demonstrating resilience, growth, and a compelling narrative alongside strong academic performance and MCAT scores.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T11:33:29.449577+00:00",
+    "topic": "Number of osteopathic (DO) medical schools",
+    "claim_a": "There are currently 42 osteopathic (DO) medical schools in the US.",
+    "claim_b": "According to AACOM, there are 46 osteopathic (DO) medical schools in the United States and 73 teaching locations.",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/how-many-medical-schools-are-in-the-us-2026-md-and-do-lists.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/how-many-medical-schools-are-in-the-us-2026-md-and-do-lists.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "According to AACOM, there are 46 osteopathic (DO) medical schools in the United States and 73 teaching locations.",
+      "explanation": "Source B directly states that according to AACOM, there are 46 osteopathic (DO) medical schools in the United States and 73 teaching locations. Source A provides a different number (42), making Claim B the more accurate and cited figure from a relevant organization.",
+      "practical_note": "Sameer should be aware of the current number of DO schools and teaching locations when considering his medical school applications.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T13:44:51.461112+00:00",
+    "topic": "Content of Source 1 vs. its Title",
+    "claim_a": "The article title states 'When Should You Take the USMLE? The Ideal Timeline'.",
+    "claim_b": "The actual content of the article is entirely focused on medical residency applications (e.g., CVs, personal statements, letters of intent, couples match, competitive residencies), with no discussion of USMLE timing or preparation.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/when-should-you-take-the-usmle-the-ideal-timeline.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/when-should-you-take-the-usmle-the-ideal-timeline.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "debunked",
+      "correct_claim": "The actual content of the article is entirely focused on medical residency applications (e.g., CVs, personal statements, letters of intent, couples match, competitive residencies), with no discussion of USMLE timing or preparation.",
+      "explanation": "The provided knowledge base does not contain the content of the article at Source A or Source B. Therefore, it is impossible to verify the claims made about the article's title versus its content. Without access to the article's text, the discrepancy cannot be confirmed or denied.",
+      "practical_note": "Since the content of the article cannot be verified, Sameer should seek out the article directly to understand its actual focus.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T13:53:37.191681+00:00",
+    "topic": "The actual content focus of Source 1 versus its title.",
+    "claim_a": "Source 1's title, 'When Should You Take the USMLE? The Ideal Timeline,' suggests it will provide guidance on the timing of the USMLE exams for medical students.",
+    "claim_b": "The actual content and summary provided for Source 1 exclusively discuss medical residency application components (e.g., personal statements, CVs, letters of intent for residency) and related topics, with no information on the USMLE exam timeline itself.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/when-should-you-take-the-usmle-the-ideal-timeline.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/when-should-you-take-the-usmle-the-ideal-timeline.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "debunked",
+      "correct_claim": "Claim B",
+      "explanation": "Claim A is incorrect because the provided evidence for Source A (which is the same as Source B) indicates that the content focuses on residency application components, not the USMLE timeline. Therefore, the title is misleading.",
+      "practical_note": "Sameer should not rely on this source for information regarding the USMLE exam timeline.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T14:01:33.320473+00:00",
+    "topic": "Utility of taking an early diagnostic MCAT test.",
+    "claim_a": "The creator (May Gao) started with a half-length diagnostic by Blueprint and scored 505, implying it was a useful starting point for their study plan.",
+    "claim_b": "The creator (Yolanda Wang) holds a 'controversial opinion' that taking a diagnostic for the MCAT is not particularly helpful when just starting out, as it can be discouraging due to lack of material knowledge.",
+    "source_a": "sources/youtube/_channels/may-gao/how-i-scored-520-on-the-mcat-my-study-schedule-templates.md",
+    "source_b": "sources/youtube/_channels/yolanda-wang/how-to-score-520-on-the-mcat-first-try-resources-tips-full-schedule.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base contains conflicting viewpoints on the utility of early MCAT diagnostics. Source A implies a diagnostic was useful, while Source B presents a 'controversial opinion' that it is not helpful initially due to potential discouragement.",
+      "practical_note": "Sameer should consider his own learning style and potential for discouragement when deciding whether to take an early diagnostic MCAT.",
+      "confidence": "MEDIUM"
+    }
+  },
+  {
+    "date": "2026-03-19T14:02:42.922533+00:00",
+    "topic": "Optimal turnaround time for secondary application submission (speed vs. quality).",
+    "claim_a": "Early submission of secondaries with a very quick turnaround (e.g., 1 day) is a key factor for securing interview invites.",
+    "claim_b": "While early submission is good, prioritizing quality over an extremely fast turnaround (e.g., 2-3 weeks, or even up to 4 weeks) is acceptable, as quality is paramount.",
+    "source_a": "sources/youtube/_channels/nsquared-md/med-school-secondaries-the-101-the-things-they-dont-tell-you.md",
+    "source_b": "sources/youtube/_channels/caroline-chen/guide-to-the-medical-school-secondaries.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence from the specified sources (Source A and Source B) to definitively verify or debunk either claim regarding the optimal turnaround time for secondary applications. The information available discusses general application strategies and target scores but lacks the specific details needed to assess the claims about submission speed versus quality.",
+      "practical_note": "Sameer should seek out the content of Source A and Source B to form a well-rounded understanding of secondary application submission strategies.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T14:07:50.469950+00:00",
+    "topic": "Applicant 'Sam's' MCAT score (Title vs. Body Text)",
+    "claim_a": "Applicant 'Sam' had a 514 MCAT score.",
+    "claim_b": "Applicant 'Sam' had a 508 MCAT score.",
+    "source_a": "sources/youtube/_channels/michael-minh-le/398-gpa514-mcat-gets-into-t10-amcas-review.md",
+    "source_b": "sources/youtube/_channels/michael-minh-le/398-gpa514-mcat-gets-into-t10-amcas-review.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base contains conflicting information regarding the applicant's MCAT score. One source states a target MCAT score of 515+, while another mentions a reported MCAT score of 515 with specific section scores. However, neither of these directly confirms or denies the specific claims of a 514 or 508 MCAT score.",
+      "practical_note": "The applicant needs to clarify their actual MCAT score to ensure accuracy in their profile.",
+      "confidence": "MEDIUM"
+    }
+  },
+  {
+    "date": "2026-03-19T16:42:30.031943+00:00",
+    "topic": "Minimum recommended MCAT study duration for achieving high scores.",
+    "claim_a": "A 3-month MCAT study plan is the shortest generally recommended duration for high scores, implying shorter periods are less ideal or more challenging.",
+    "claim_b": "A 2-month MCAT study plan can lead to a 520+ (99th percentile) score, demonstrating that a shorter, highly intensive period is feasible for top scores.",
+    "source_a": "sources/youtube/_channels/medschoolcoach/ultimate-3-month-mcat-study-plan-how-to-score-520-in-under-10-minutes.md",
+    "source_b": "sources/youtube/_channels/royce-dong/how-i-scored-520-99th-percentile-complete-2-month-mcat-study-plan.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence to verify or debunk either Claim A or Claim B regarding the minimum recommended MCAT study duration for achieving high scores. The sources discuss MCAT preparation in general terms, target scores, and timelines, but do not offer comparative analysis of different study durations.",
+      "practical_note": "Sameer should consult external resources or experienced mentors to determine the optimal MCAT study duration for his individual needs and goals.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T18:56:16.468717+00:00",
+    "topic": "The utility and timing of 'gap years' in the medical education journey.",
+    "claim_a": "Taking a gap year *during* medical school, often for dedicated research, is a common and effective strategy for students targeting competitive residency specialties.",
+    "claim_b": "A '0 Gap Year plan' is achievable for pre-meds who strategically build their profile from freshman year, emphasizing a clear narrative and understanding the admissions process.",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/should-you-take-a-gap-year-during-med-school.md",
+    "source_b": "sources/youtube/_channels/michael-minh-le/the-0-gap-year-plan-in-2024.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information that directly addresses the utility or timing of gap years *during* medical school (Claim A) or the feasibility of a '0 Gap Year plan' for pre-meds (Claim B). The existing information focuses on residency application components like USMLE scores and letters of intent, and general pre-med applicant profiles.",
+      "practical_note": "Sameer should seek out resources specifically discussing gap year strategies during medical school and pre-med planning to make informed decisions.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T19:05:57.814751+00:00",
+    "topic": "Importance of medical school ranking for residency options and professional outlook.",
+    "claim_a": "Medical school ranking doesn't matter for residency; candidacy is determined by personal accomplishments (clerkship grades, step scores, LORs, research, resume).",
+    "claim_b": "Medical school ranking is everything; higher-ranked schools offer inherent advantages (better research, clinical exposure, faculty) and a 'halo effect' that benefits residency applications.",
+    "source_a": "sources/youtube/_channels/michael-minh-le/does-it-matter-to-go-to-a-top-20-med-school.md",
+    "source_b": "sources/youtube/_channels/michael-minh-le/does-it-matter-to-go-to-a-top-20-med-school.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence to definitively support or refute either claim regarding the importance of medical school ranking for residency and professional outlook. The information focuses on applicant goals and specialty competitiveness rather than the impact of medical school tier on residency placement.",
+      "practical_note": "Sameer should focus on building a strong application profile with excellent grades, MCAT scores, research, and LORs, as these are consistently highlighted as crucial for residency applications.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T21:25:00.350172+00:00",
+    "topic": "Impact of race/ethnicity on medical school admissions",
+    "claim_a": "Some individuals have been told it would be easier for them to get into medical school as a hijab-wearing female, regardless of GPA, MCAT score, or experience [1].",
+    "claim_b": "Race/ethnicity should have no effect on admissions and people would stop saying things like 'you only got in because you're such and such' if schools weren't allowed to factor in race/ethnicity [1].",
+    "source_a": "sources/reddit/r-premed/it-do-be-like-this-sometimes.md",
+    "source_b": "sources/reddit/r-premed/it-do-be-like-this-sometimes.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information directly addressing the impact of race/ethnicity or gender identity on medical school admissions, nor does it offer evidence to support or refute the claims made in Source A and Source B. The sources cited in the claims are external to the provided knowledge base.",
+      "practical_note": "This applicant should seek out current and reliable information regarding medical school admissions policies and diversity initiatives from official medical school websites and reputable pre-medical advising resources.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T21:30:19.950526+00:00",
+    "topic": "Value of specific languages for medical school applications",
+    "claim_a": "Being bilingual in Urdu is less valuable than Spanish due to the smaller population of Urdu speakers in the US.",
+    "claim_b": "The ability to communicate and advocate for patients in another language, regardless of what it is, is equally as valuable.",
+    "source_a": "sources/reddit/r-premed/bilingualism.md",
+    "source_b": "sources/reddit/r-premed/bilingualism.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information that directly addresses the comparative value of Urdu versus Spanish for medical school applications or the general value of bilingualism in patient advocacy. Therefore, neither Claim A nor Claim B can be verified or debunked.",
+      "practical_note": "Sameer should seek out additional resources or advice regarding the value of specific languages for medical school applications.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T23:40:20.548043+00:00",
+    "topic": "Comparison of third-party vs. AAMC MCAT test difficulty",
+    "claim_a": "Third-party tests are generally harder than AAMC tests [1].",
+    "claim_b": "Blueprint (BP) is way harder than AAMC, especially for C/P [1].",
+    "source_a": "sources/reddit/r-mcat/six-weeks-out.md",
+    "source_b": "sources/reddit/r-mcat/six-weeks-out.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "Blueprint (BP) is way harder than AAMC, especially for C/P",
+      "explanation": "The provided evidence directly supports the claim that third-party MCAT tests, specifically Blueprint (BP), are generally perceived as harder than AAMC materials. One source explicitly states that Blueprint is 'way harder than AAMC, especially for C/P.'",
+      "practical_note": "Sameer should prioritize AAMC materials for his MCAT preparation, as they are considered the most representative of the actual exam difficulty.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T23:40:24.498756+00:00",
+    "topic": "Difficulty and representativeness of AAMC FL 6 compared to the actual MCAT exam",
+    "claim_a": "AAMC FL 6 felt like a whole different test and led to significantly lower scores [1].",
+    "claim_b": "The real MCAT exam felt very similar to all the FLs, and calling AAMC FL 6 a 'whole different test' is absurd [1].",
+    "source_a": "sources/reddit/r-mcat/aamc-fl-6.md",
+    "source_b": "sources/reddit/r-mcat/aamc-fl-6.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base contains conflicting claims from the same source (r/mcat) regarding the difficulty and representativeness of AAMC FL 6 compared to the actual MCAT exam. One perspective states it felt like a 'whole different test' leading to lower scores, while another calls this assertion 'absurd' and claims the real MCAT felt similar to all FLs. There is no external evidence to corroborate either claim.",
+      "practical_note": "Sameer should be aware that perceptions of AAMC FL 6 vary widely among test-takers, and he should prepare for a range of experiences.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T23:40:24.498756+00:00",
+    "topic": "Perceived difficulty of AAMC FL 6",
+    "claim_a": "AAMC FL 6 was perceived as significantly harder than past AAMC FLs by one user [1].",
+    "claim_b": "If no one told a user that FL 6 was supposed to be 'different,' they wouldn't have thought it was, and their score only dropped slightly [1].",
+    "source_a": "sources/reddit/r-mcat/aamc-fl-6.md",
+    "source_b": "sources/reddit/r-mcat/aamc-fl-6.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "AAMC FL 6 was perceived as significantly harder than past AAMC FLs by one user [1].",
+      "explanation": "Source A directly states that AAMC FL 6 was perceived as significantly harder than past AAMC FLs by one user. Source B, while offering a counterpoint about individual perception and score impact, does not invalidate the initial claim that *some users* perceived it as harder.",
+      "practical_note": "Sameer should be aware that AAMC FL 6 may present a more challenging experience than previous FLs, and adjust his study expectations accordingly.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T23:42:31.596438+00:00",
+    "topic": "Aldosterone levels",
+    "claim_a": "Aldosterone decreases.",
+    "claim_b": "First Aid for the USMLE Step 1 reportedly states increased aldosterone.",
+    "source_a": "sources/reddit/r-medicalschoolanki/aldosterone-decreases-or-increases.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/aldosterone-decreases-or-increases.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided evidence presents conflicting information regarding aldosterone levels. One source from Reddit suggests aldosterone decreases, while another reference to First Aid for the USMLE Step 1 reportedly states increased aldosterone. There is no definitive evidence to resolve this discrepancy.",
+      "practical_note": "Sameer should seek clarification on aldosterone levels from a more authoritative source before the MCAT.",
+      "confidence": "MEDIUM"
+    }
+  },
+  {
+    "date": "2026-03-19T23:49:45.659480+00:00",
+    "topic": "Acceptability of community college prerequisites for medical school applications",
+    "claim_a": "Pre-med advisors stated that prerequisites must be taken at a 4-year university if taken as a non-degree seeking student to be accepted by competitive medical schools.",
+    "claim_b": "It is acceptable to take prerequisite courses at a local community college, and not all medical school matriculants come from highly prestigious undergraduate institutions.",
+    "source_a": "sources/reddit/r-premed/advice-needed-regretting-dropping-premed-5-months-post-undergrad.md",
+    "source_b": "sources/reddit/r-premed/advice-needed-regretting-dropping-premed-5-months-post-undergrad.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information directly addressing the acceptability of community college prerequisites for medical school applications. The existing entries focus on medical career demand, specialty competitiveness, and applicant targets, but do not offer guidance on prerequisite course locations.",
+      "practical_note": "Sameer should consult with his pre-med advisor at Vanderbilt University for definitive guidance on this matter.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T23:50:26.518496+00:00",
+    "topic": "Difficulty and content expansion in medical education",
+    "claim_a": "Medical school is becoming harder and harder.",
+    "claim_b": "There has not been much added to medical education in the past 40 years that has been needed to increase your functionality as a doctor.",
+    "source_a": "sources/reddit/r-medicalschool/my-frontal-lobe-i-dont-fell-so-good.md",
+    "source_b": "sources/reddit/r-medicalschool/my-frontal-lobe-i-dont-fell-so-good.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided evidence does not directly address the claims about the increasing difficulty of medical school or the lack of necessary content expansion in the past 40 years. The sources focus on the challenges of work-life balance in medical training and residency, which is a related but distinct topic.",
+      "practical_note": "Sameer should seek out more specific information regarding the evolution of medical school curriculum and perceived increases in difficulty.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T23:50:26.518496+00:00",
+    "topic": "Comparison of current vs. past medical school difficulty",
+    "claim_a": "Today's med school is so much easier.",
+    "claim_b": "It's strange for a educated man to be so oblivious to the fact that medicine is only getting broader and therefore harder.",
+    "source_a": "sources/reddit/r-medicalschool/my-frontal-lobe-i-dont-fell-so-good.md",
+    "source_b": "sources/reddit/r-medicalschool/my-frontal-lobe-i-dont-fell-so-good.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information that directly compares the difficulty of medical school today versus in the past. The sources discuss current medical career demands and competitiveness, but not historical trends in medical school rigor.",
+      "practical_note": "Sameer should focus on understanding the current demands of medical school and the evolving landscape of medicine rather than relying on anecdotal comparisons of past difficulty.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T23:50:33.361245+00:00",
+    "topic": "Aldosterone levels",
+    "claim_a": "Aldosterone decreases [2].",
+    "claim_b": "First Aid states increased aldosterone [2].",
+    "source_a": "sources/reddit/r-medicalschoolanki/aldosterone-decreases-or-increases.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/aldosterone-decreases-or-increases.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base contains conflicting information regarding aldosterone levels. One source suggests aldosterone decreases, while another references 'First Aid' stating it increases. There is no definitive evidence to resolve this discrepancy.",
+      "practical_note": "Sameer should seek clarification on aldosterone's effect from a more authoritative source, such as a textbook or lecture notes, to avoid confusion.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-19T23:51:19.014965+00:00",
+    "topic": "MCAT deadline for gap year applicants",
+    "claim_a": "For a gap year applicant, the latest to take the MCAT is mid-May of senior year.",
+    "claim_b": "For a gap year applicant, the latest to take the MCAT is mid-May of senior year.",
+    "source_a": "sources/reddit/r-premed/does-studying-abroad-look-better-or-just-getting-more-different-clinical-experie.md",
+    "source_b": "sources/reddit/r-premed/does-studying-abroad-look-better-or-just-getting-more-different-clinical-experie.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided evidence discusses MCAT timelines in relation to application cycles and personal timelines, but it does not explicitly state the latest possible date to take the MCAT for a gap year applicant. The information focuses on when to take the MCAT for the current or upcoming application cycle, not a definitive deadline for those planning to take a gap year.",
+      "practical_note": "Sameer should consult official medical school application resources or advisors to determine the precise MCAT deadline for gap year applicants.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T23:51:36.184568+00:00",
+    "topic": "Determination of alpha vs. beta glycosidic bonds based on orientation",
+    "claim_a": "If the CHOHCHOHCH2OH chain on sialic acid is equatorial, it points down and is therefore cis to the anomeric carbon's OR, making the bond beta as drawn. For it to be alpha, that group should be drawn in an axial position.",
+    "claim_b": "The bond is alpha 2-3, and 'down down is just alpha'.",
+    "source_a": "sources/reddit/r-mcat/determining-alpha-vs-beta-glycosidic-bond.md",
+    "source_b": "sources/reddit/r-mcat/determining-alpha-vs-beta-glycosidic-bond.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base contains a synthesized document on glycosidic bonds, but it is incomplete and does not contain the specific information needed to verify or debunk Claims A and B regarding sialic acid and alpha/beta glycosidic bond determination. The existing snippets on organic chemistry and glycosidic bonds do not address the stereochemistry of the CHOHCHOHCH2OH chain in relation to anomeric carbon orientation.",
+      "practical_note": "Sameer will need to consult additional resources to clarify the rules for determining alpha vs. beta glycosidic bonds in sialic acid.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T23:51:36.184568+00:00",
+    "topic": "Determination of alpha vs. beta glycosidic bonds based on orientation",
+    "claim_a": "The orientation of the CH2OH group on carbon 6 being down and the oxygen on carbon 1 being down would indicate a beta bond.",
+    "claim_b": "The bond is alpha 2-3, and 'down down is just alpha'.",
+    "source_a": "sources/reddit/r-mcat/determining-alpha-vs-beta-glycosidic-bond.md",
+    "source_b": "sources/reddit/r-mcat/determining-alpha-vs-beta-glycosidic-bond.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base contains a synthesized fact about glycosidic bonds that references the source for determining alpha vs. beta bonds. However, the specific details of how the orientation of the CH2OH group and the oxygen on carbon 1 determine alpha or beta bonds, as stated in Claim A and Claim B, are not present in the extracted evidence. Therefore, it is not possible to verify or debunk either claim.",
+      "practical_note": "Sameer should seek out more detailed information on the structural determinants of alpha and beta glycosidic bonds to solidify his understanding.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T23:52:03.489048+00:00",
+    "topic": "MCAT score impact on admission",
+    "claim_a": "Some medical schools reject applicants with MCAT scores of 520+ if they are not well-rounded.",
+    "claim_b": "Applicants with MCAT scores of 520+ likely get into some medical school.",
+    "source_a": "sources/reddit/r-mcat/morale-booster-for-my-fellow-721-and-722-test-takers.md",
+    "source_b": "sources/reddit/r-mcat/morale-booster-for-my-fellow-721-and-722-test-takers.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence to verify or debunk claims about specific MCAT score thresholds and their impact on admission, especially concerning the 'well-roundedness' aspect. The sources discuss MCAT preparation and target scores but do not offer insights into rejection scenarios for high scorers.",
+      "practical_note": "Sameer should focus on achieving a strong MCAT score while also developing a well-rounded profile through extracurriculars and experiences.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-19T23:53:13.153917+00:00",
+    "topic": "Timing of program knowledge of match results",
+    "claim_a": "Programs find out who matched with them today.",
+    "claim_b": "Programs already knew on Monday who matched with them.",
+    "source_a": "sources/reddit/r-medicalschool/our-programs-find-out-our-names-today.md",
+    "source_b": "sources/reddit/r-medicalschool/our-programs-find-out-our-names-today.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information regarding the specific timing of when medical programs receive match results. The sources discuss NRMP match data in general and applicant profiles but do not address the program's perspective on receiving match notifications.",
+      "practical_note": "This information is not currently available in your knowledge base and does not directly impact your current pre-med planning.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:01:12.226189+00:00",
+    "topic": "Categorization of harm reduction volunteering",
+    "claim_a": "Harm reduction volunteering can be categorized as clinical volunteering.",
+    "claim_b": "Harm reduction volunteering can be categorized as non-clinical volunteering.",
+    "source_a": "sources/reddit/r-premed/does-harm-reduction-volunteering-count-as-non-clinical-volunteering.md",
+    "source_b": "sources/reddit/r-premed/does-harm-reduction-volunteering-count-as-non-clinical-volunteering.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "Harm reduction volunteering can be categorized as non-clinical volunteering.",
+      "explanation": "The provided knowledge base indicates that harm reduction volunteering is considered a strong extracurricular activity that complements specialized research. It is implicitly categorized as non-clinical by its association with community health/leadership and its role in demonstrating concrete impact outside of direct patient care.",
+      "practical_note": "Sameer should continue to highlight his harm reduction organization founding and activities as a key component of his well-rounded pre-med profile.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:01:12.226189+00:00",
+    "topic": "Categorization of harm reduction volunteering",
+    "claim_a": "Harm reduction volunteering can be categorized as clinical volunteering.",
+    "claim_b": "Harm reduction volunteering can be categorized as non-clinical volunteering.",
+    "source_a": "sources/reddit/r-premed/does-harm-reduction-volunteering-count-as-non-clinical-volunteering.md",
+    "source_b": "sources/reddit/r-premed/does-harm-reduction-volunteering-count-as-non-clinical-volunteering.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "Harm reduction volunteering can be categorized as non-clinical volunteering.",
+      "explanation": "The provided knowledge base mentions that Sameer is the founder of a harm reduction organization, and this is listed as a 'strong, high-impact extracurricular' alongside his specialized neuroscience research. This context implies that harm reduction is viewed as a distinct category of extracurricular activity, separate from clinical experience, which is also noted as needing to be solidified. Therefore, it is categorized as non-clinical.",
+      "practical_note": "Sameer's harm reduction work is a valuable non-clinical extracurricular that complements his research and should be highlighted as such.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:01:12.226189+00:00",
+    "topic": "Categorization of harm reduction volunteering",
+    "claim_a": "Harm reduction volunteering can be categorized as clinical volunteering.",
+    "claim_b": "Harm reduction volunteering can be categorized as non-clinical volunteering.",
+    "source_a": "sources/reddit/r-premed/does-harm-reduction-volunteering-count-as-non-clinical-volunteering.md",
+    "source_b": "sources/reddit/r-premed/does-harm-reduction-volunteering-count-as-non-clinical-volunteering.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "Harm reduction volunteering can be categorized as non-clinical volunteering.",
+      "explanation": "The provided knowledge base explicitly states that Sameer is the founder of a harm reduction organization and that this is considered a strong extracurricular. Furthermore, the context of the question implies a distinction between clinical and non-clinical volunteering, and harm reduction activities, while valuable, typically do not involve direct patient diagnosis or treatment in the way clinical volunteering does.",
+      "practical_note": "Sameer should categorize his harm reduction volunteering as non-clinical on his applications, highlighting its leadership and community impact.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:01:31.296913+00:00",
+    "topic": "Requirement of paid vs. volunteer clinical experience",
+    "claim_a": "Paid clinical experience is necessary for medical school applications.",
+    "claim_b": "Volunteer clinical experience can be sufficient if it involves a hands-on role in patient care and demonstrates direct impact on patient care.",
+    "source_a": "sources/reddit/r-premed/paid-vs-volunteer-clinical.md",
+    "source_b": "sources/reddit/r-premed/paid-vs-volunteer-clinical.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain specific information regarding the necessity of paid versus volunteer clinical experience for medical school applications. The existing entries focus on MCAT preparation, general healthcare experience hours, and PA school requirements, none of which directly address this distinction for medical school.",
+      "practical_note": "Sameer should seek out more specific resources on medical school clinical experience requirements to clarify this point.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:02:00.603144+00:00",
+    "topic": "Order of local anesthetic effect on nerve fibers",
+    "claim_a": "Local anesthetics work faster on myelinated fibers [2].",
+    "claim_b": "Small unmyelinated fibers are blocked first [2].",
+    "source_a": "sources/reddit/r-medicalschoolanki/totally-not-confused.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/totally-not-confused.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information regarding the order of nerve fiber blockade by local anesthetics. Therefore, it is not possible to verify or debunk either Claim A or Claim B.",
+      "practical_note": "Sameer should seek out reliable medical or pharmacology resources to clarify the mechanism of action of local anesthetics.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:02:17.276635+00:00",
+    "topic": "Acceptability of taking pre-medical prerequisite courses at community colleges",
+    "claim_a": "Pre-med advisors stated that prerequisites must be taken at a 4-year university to be accepted into a competitive medical school.",
+    "claim_b": "It is acceptable to take prerequisite courses at a local community college, and not all medical school matriculants come from highly prestigious undergraduate institutions.",
+    "source_a": "sources/reddit/r-premed/advice-needed-regretting-dropping-premed-5-months-post-undergrad.md",
+    "source_b": "sources/reddit/r-premed/advice-needed-regretting-dropping-premed-5-months-post-undergrad.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence to verify or debunk the claims made in Source A and Source B regarding the acceptability of taking pre-medical prerequisite courses at community colleges. While Source B mentions community colleges as places to obtain CNA certification, this is not directly related to prerequisite courses for medical school.",
+      "practical_note": "Sameer should seek direct guidance from Vanderbilt's pre-med advisors regarding the acceptability of community college courses for medical school prerequisites.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T00:05:57.782920+00:00",
+    "topic": "Classification of Mental Health Technician experience as clinical",
+    "claim_a": "A mental health technician role may not count as clinical experience.",
+    "claim_b": "A mental health technician role is considered by some to be strong clinical experience for medical school.",
+    "source_a": "sources/reddit/r-premed/psych.md",
+    "source_b": "sources/reddit/r-premed/interview-advice-for-mental-health-technician-mht-please.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct information about whether a Mental Health Technician role is considered clinical experience by medical schools. Source A suggests it may not count, while Source B indicates it is considered strong clinical experience by some. Without further clarification or official guidelines, it is impossible to definitively verify either claim.",
+      "practical_note": "Sameer should seek clarification from medical school admissions offices or pre-med advisors regarding the classification of his Mental Health Technician experience.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T00:06:20.459936+00:00",
+    "topic": "Aldosterone levels",
+    "claim_a": "Aldosterone decreases.",
+    "claim_b": "First Aid says increased aldosterone.",
+    "source_a": "sources/reddit/r-medicalschoolanki/aldosterone-decreases-or-increases.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/aldosterone-decreases-or-increases.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base contains conflicting information regarding aldosterone levels. One source suggests aldosterone decreases, while another cites 'First Aid' as stating increased aldosterone. There is no definitive evidence to resolve this discrepancy.",
+      "practical_note": "Sameer should be aware of this conflicting information and seek clarification from a reliable source or instructor.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:06:43.774946+00:00",
+    "topic": "Acceptability of community college prerequisites for medical school",
+    "claim_a": "Pre-med advisors stated that prerequisite courses must be taken at a 4-year university for competitive medical school admissions.",
+    "claim_b": "It is acceptable to take prerequisite courses at a local community college for medical school admissions.",
+    "source_a": "sources/reddit/r-premed/advice-needed-regretting-dropping-premed-5-months-post-undergrad.md",
+    "source_b": "sources/reddit/r-premed/advice-needed-regretting-dropping-premed-5-months-post-undergrad.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information that directly addresses the acceptability of community college prerequisites for medical school admissions. The sources discuss medical schools in Missouri and general medical career information, but not the specifics of prerequisite course locations.",
+      "practical_note": "Sameer should consult with Vanderbilt's pre-med advisors or directly contact medical schools for clarification on their policies regarding community college prerequisites.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T00:11:00.003854+00:00",
+    "topic": "Admissions Committee Priorities and Focus on Social Justice",
+    "claim_a": "Medical school admissions committees do not actually care about poor people, despite stating otherwise.",
+    "claim_b": "There is a growing focus on social justice and service in medicine because more people are realizing how it impacts a significant portion of patients.",
+    "source_a": "sources/reddit/r-premed/med-schools-are-so-fucking-fake.md",
+    "source_b": "sources/reddit/r-premed/dont-fit-in-as-a-future-doc.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence to verify or debunk Claim A regarding medical school admissions committees' true feelings about serving the poor. While Claim B suggests a growing focus on social justice and service due to patient impact, there's no information to directly support or refute the sincerity of admissions committees' stated priorities in Claim A.",
+      "practical_note": "Sameer should focus on demonstrating genuine commitment to social justice and service through his experiences, as this is a stated area of interest for medical schools.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T00:11:13.792012+00:00",
+    "topic": "Utility of Pathoma for Step 1 preparation",
+    "claim_a": "Pathoma chapters 1-3 were considered 'overhyped' and did not feel helpful for the real Step 1 deal.",
+    "claim_b": "Pathoma videos are recommended to go through to understand concepts before deciding on Anking cards.",
+    "source_a": "sources/reddit/r-medicalschoolanki/anki-does-work-step-1-write-up.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/should-i-do-all-the-anking-renal-physiology-cards-for-step-1.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information directly addressing the utility of Pathoma chapters 1-3 for Step 1 preparation or the recommendation of Pathoma videos before using Anking cards. The existing evidence focuses on residency applications, USMLE Step 2 CK, and general residency match processes.",
+      "practical_note": "Sameer should seek out more specific resources or discussions regarding Pathoma's effectiveness for Step 1 preparation.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T00:13:56.214163+00:00",
+    "topic": "MCAT FL 6 representativeness",
+    "claim_a": "Concerns about the MCAT test changing are overblown, and the real thing felt very similar to all the FLs [3].",
+    "claim_b": "A user felt AAMC FL 6 was a whole different test and scored significantly lower than on previous FLs [3].",
+    "source_a": "sources/reddit/r-mcat/aamc-fl-6.md",
+    "source_b": "sources/reddit/r-mcat/aamc-fl-6.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The evidence presents conflicting user opinions regarding the representativeness of AAMC FL 6. One user found it very similar to the actual MCAT, while another felt it was a 'whole different test' and scored significantly lower. There is no objective data to definitively support either claim.",
+      "practical_note": "Sameer should be aware that AAMC FL 6 might not be a perfect predictor of his performance on the actual MCAT and should consider a range of outcomes.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:14:02.537685+00:00",
+    "topic": "Timing of AAMC vs. Third-Party Practice Exams",
+    "claim_a": "It is recommended to save AAMC exams for the last few weeks of MCAT preparation [4].",
+    "claim_b": "A Blueprint half-length diagnostic test score was 508 without content review outside of metabolic pathways [2].",
+    "source_a": "sources/reddit/r-mcat/six-weeks-out.md",
+    "source_b": "sources/reddit/r-mcat/some-tips-and-tricks-from-the-100th-percentile.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "It is recommended to save AAMC exams for the last few weeks of MCAT preparation [4].",
+      "explanation": "The knowledge base explicitly states that 'utilizing AAMC materials as the test date approaches' is a recommended MCAT study strategy. This aligns with Claim A, which suggests saving AAMC exams for the final weeks of preparation.",
+      "practical_note": "Sameer should prioritize using third-party practice exams and content review earlier in his preparation, reserving AAMC materials for the final weeks before his August 1st MCAT exam.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T00:14:02.537685+00:00",
+    "topic": "Difficulty Comparison of AAMC vs. Third-Party Exams",
+    "claim_a": "Third-party MCAT tests are generally considered harder than AAMC exams [4].",
+    "claim_b": "A Blueprint half-length diagnostic test score was 508 without content review outside of metabolic pathways [2].",
+    "source_a": "sources/reddit/r-mcat/six-weeks-out.md",
+    "source_b": "sources/reddit/r-mcat/some-tips-and-tricks-from-the-100th-percentile.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence to verify or debunk Claim A regarding the relative difficulty of third-party MCAT exams compared to AAMC exams. While Claim B is presented with a source, the knowledge base does not contain the content of that source to confirm the Blueprint score.",
+      "practical_note": "Sameer should seek out more direct comparisons of third-party vs. AAMC MCAT practice exams and analyze his own performance on different test banks when he begins his MCAT preparation.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T00:14:41.483656+00:00",
+    "topic": "MCAT score expectations",
+    "claim_a": "Goal for MCAT score should be 510+ to have a shot at MD programs [2]",
+    "claim_b": "Mean score of 509 on practice MCAT exams thus far [1]",
+    "source_a": "unknown",
+    "source_b": "sources/reddit/r-premed/urm-with-31-undergrad-gpa-with-2-research-publications-1-clinical-first-name-and.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "Claim A suggests a 510+ MCAT score is needed for MD programs, while Claim B states a mean practice score of 509. The provided knowledge base contains conflicting target MCAT scores (510, 515+) and a single practice score of 487, but no definitive statement on the average practice score or a universally accepted minimum for MD programs.",
+      "practical_note": "Sameer should focus on achieving a high MCAT score, ideally above 510, and continue to track his practice scores to gauge progress.",
+      "confidence": "MEDIUM"
+    }
+  },
+  {
+    "date": "2026-03-20T02:15:58.322482+00:00",
+    "topic": "Timeline of ADHD diagnosis",
+    "claim_a": "ADHD diagnosis in August of 2023.",
+    "claim_b": "Diagnosed with ADHD in 1st grade.",
+    "source_a": "sources/reddit/r-mcat/mcat-accommodations-assesment-please-be-honest.md",
+    "source_b": "sources/reddit/r-mcat/i-am-literally-crying-mcat-accommodations.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base contains multiple mentions of ADHD in relation to medical school applications and accommodations. However, it does not contain specific dates or details about Sameer Ilyas's personal diagnosis timeline. Therefore, it's impossible to verify either claim A or claim B.",
+      "practical_note": "Sameer should ensure his personal narrative and any application materials accurately reflect his ADHD diagnosis timeline.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T02:15:58.322482+00:00",
+    "topic": "History of accommodations",
+    "claim_a": "No history of accommodations in any educational setting.",
+    "claim_b": "Never had accommodations in any educational setting, including graduate school.",
+    "source_a": "sources/reddit/r-mcat/mcat-accommodations-assesment-please-be-honest.md",
+    "source_b": "sources/reddit/r-mcat/i-am-literally-crying-mcat-accommodations.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided evidence contains conflicting information regarding the history of accommodations for individuals discussed in the sources. One source suggests an ADHD diagnosis in August 2023, while another states a diagnosis in 1st grade, making it impossible to definitively verify either claim about the applicant's personal history of accommodations.",
+      "practical_note": "Sameer should clarify his personal history with accommodations to ensure accurate self-representation.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T02:17:41.420409+00:00",
+    "topic": "MCAT score suitability for MD programs",
+    "claim_a": "The applicant's MCAT score of 507 is fine.",
+    "claim_b": "The applicant may want to retake the MCAT if focused on MD.",
+    "source_a": "sources/reddit/r-premed/unsuccessful-match-day-next-steps.md",
+    "source_b": "sources/reddit/r-premed/unsuccessful-match-day-next-steps.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": "null",
+      "explanation": "The provided knowledge base does not contain Sameer Ilyas's actual MCAT score. It only mentions a target MCAT score of 510 and a practice FL score of 487. Therefore, it's impossible to verify whether a score of 507 is 'fine' or if a retake is advisable for T20-T40 MD programs.",
+      "practical_note": "Sameer needs to obtain his actual MCAT score to assess its suitability for his target medical schools.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T02:19:07.850082+00:00",
+    "topic": "Ability of individuals with personality disorders to be good partners",
+    "claim_a": "Individuals with personality disorders cannot be good partners.",
+    "claim_b": "You can have a personality disorder and be a good partner.",
+    "source_a": "sources/reddit/r-mcat/cluster-b-personality-disorders-a-cautionary-tale.md",
+    "source_b": "sources/reddit/r-mcat/cluster-b-personality-disorders-a-cautionary-tale.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information regarding the ability of individuals with personality disorders to be good partners. The sources discuss medical specialty choices and institutional structures, which are not relevant to the claims about personality disorders and relationships.",
+      "practical_note": "This information is not relevant to your pre-med academic or career planning at this time.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T02:19:10.919315+00:00",
+    "topic": "International student admissions to US medical schools",
+    "claim_a": "It may be possible for international students to apply to medical school in the US or Canada, depending on the school, with some schools accepting them on a case-by-case basis.",
+    "claim_b": "It is extremely unlikely for international students to apply to medical school in the US, as most MD schools require a degree from a US institution.",
+    "source_a": "sources/reddit/r-mcat/can-an-international-students-with-a-australian-bachelors-degree-apply-for-medic.md",
+    "source_b": "sources/reddit/r-mcat/can-an-international-students-with-a-australian-bachelors-degree-apply-for-medic.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain information directly addressing the admissibility of international students to US or Canadian medical schools. The evidence focuses on US medical school statistics and general pre-med advice, not international applicant policies.",
+      "practical_note": "Sameer should seek out specific information from medical school admissions offices or reputable pre-med advising resources regarding international student applications.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T02:19:33.552999+00:00",
+    "topic": "Community college courses",
+    "claim_a": "Taking Sociology and Philosophy at a community college is generally acceptable for holistic admissions [1].",
+    "claim_b": "Taking Sociology and Philosophy at a community college is generally acceptable [1].",
+    "source_a": "sources/reddit/r-premed/which-classes-look-best.md",
+    "source_b": "sources/reddit/r-premed/which-classes-look-best.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain specific information regarding the acceptability of community college courses in Sociology and Philosophy for holistic admissions. While there is mention of community college transfers and GPAs, it does not address the specific course types or their impact on holistic review.",
+      "practical_note": "Sameer should consult with Vanderbilt's pre-med advising office or directly with medical school admissions committees to confirm the acceptability of community college courses for his application.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T02:20:12.635163+00:00",
+    "topic": "Classification of hospice volunteering as clinical or non-clinical",
+    "claim_a": "Hospice volunteering is considered clinical if the volunteer interacts with patients [1].",
+    "claim_b": "Some hospice programs consider volunteer roles non-clinical and prohibit patient contact for liability reasons [2].",
+    "source_a": "sources/reddit/r-premed/what-kind-of-volunteering-is-hospice.md",
+    "source_b": "sources/reddit/r-premed/is-being-a-hospice-volunteer-going-to-count-toward-getting-clinical-hours-for-me.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "verified",
+      "correct_claim": "Claim A: Hospice volunteering is considered clinical if the volunteer interacts with patients [1].",
+      "explanation": "Source A states that hospice volunteering is considered clinical if patient interaction occurs. Source B supports this by mentioning that some hospice programs prohibit patient contact for liability reasons, implying that patient contact is the defining factor for clinical classification.",
+      "practical_note": "Sameer should confirm if his hospice volunteering role involves direct patient interaction to ensure it counts as clinical experience.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T02:20:12.635163+00:00",
+    "topic": "Classification of hospice volunteering as clinical or non-clinical",
+    "claim_a": "Hospice volunteering is considered 100% clinical [1].",
+    "claim_b": "VCU counts hospice as non-clinical [2].",
+    "source_a": "sources/reddit/r-premed/what-kind-of-volunteering-is-hospice.md",
+    "source_b": "sources/reddit/r-premed/is-being-a-hospice-volunteer-going-to-count-toward-getting-clinical-hours-for-me.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence to verify or debunk either Claim A or Claim B regarding the classification of hospice volunteering. The sources cited for these claims are external (Reddit) and not directly accessible within the provided knowledge base.",
+      "practical_note": "Sameer should seek clarification from admissions committees or pre-health advisors at Vanderbilt or other institutions regarding how hospice volunteering is classified for clinical hours.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T02:20:12.635163+00:00",
+    "topic": "Classification of hospice volunteering as clinical or non-clinical",
+    "claim_a": "Hospice volunteering is considered clinical unless there is no contact with patients [1].",
+    "claim_b": "Some hospice programs are adamant about their roles being non-clinical and generally not allowing patient touch for liability reasons [2].",
+    "source_a": "sources/reddit/r-premed/what-kind-of-volunteering-is-hospice.md",
+    "source_b": "sources/reddit/r-premed/is-being-a-hospice-volunteer-going-to-count-toward-getting-clinical-hours-for-me.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "Claim A suggests hospice volunteering is clinical unless there's no patient contact, while Claim B states some hospice programs are adamant about their roles being non-clinical due to liability and restrictions on patient touch. The provided knowledge base does not contain specific information to definitively confirm or deny either claim regarding the classification of hospice volunteering.",
+      "practical_note": "Sameer should clarify the specific nature of his hospice volunteering role with the program to determine if it will count as clinical experience.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T02:23:18.628441+00:00",
+    "topic": "Credibility of research achievements",
+    "claim_a": "2600 hours of research and 7 high impact publications as a junior are hard to believe.",
+    "claim_b": "The research profile is insane and very competitive for even T5 programs, with 7 publications being a ton and Nature and Science being HUGE.",
+    "source_a": "sources/reddit/r-premed/advice-to-get-into-t10-medical-schools-for-student-coming-out-of-community-colle.md",
+    "source_b": "sources/reddit/r-premed/advice-to-get-into-t10-medical-schools-for-student-coming-out-of-community-colle.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "debunked",
+      "correct_claim": "Claim A: 2600 hours of research and 7 high impact publications as a junior are hard to believe.",
+      "explanation": "The provided knowledge base does not contain any information about Sameer Ilyas's specific research achievements, hours, or publications. Therefore, it is impossible to verify or debunk the claims about his research profile based on the given evidence. The claims are about a hypothetical or unstated research profile, not one documented in the provided materials.",
+      "practical_note": "Since Sameer's research achievements are not detailed in the provided knowledge base, the credibility of the claims about his research cannot be assessed.",
+      "confidence": "HIGH"
+    }
+  },
+  {
+    "date": "2026-03-20T02:24:11.661321+00:00",
+    "topic": "Interpretation of a 511 diagnostic MCAT score",
+    "claim_a": "A diagnostic MCAT score of 511 is considered by some to be equivalent to 517+ on AAMC materials [1].",
+    "claim_b": "A score of 511 on a practice exam may be perceived as inflated if it is a third attempt on that specific practice exam [1].",
+    "source_a": "sources/reddit/r-mcat/got-accepted-pre-med-just-tried-a-diagnostic-and-wondering-how-fed-i-am.md",
+    "source_b": "sources/reddit/r-mcat/got-accepted-pre-med-just-tried-a-diagnostic-and-wondering-how-fed-i-am.md",
+    "resolved": true,
+    "resolution": {
+      "verdict": "inconclusive",
+      "correct_claim": null,
+      "explanation": "The provided knowledge base does not contain direct evidence to verify or debunk Claim A regarding the equivalence of a 511 diagnostic MCAT score to 517+ on AAMC materials. Similarly, there is no information to confirm or deny Claim B about a score of 511 being perceived as inflated on a third attempt of a practice exam.",
+      "practical_note": "Sameer should seek external resources to understand the predictive value of diagnostic MCAT scores and the impact of repeated practice exams on score interpretation.",
+      "confidence": "LOW"
+    }
+  },
+  {
+    "date": "2026-03-20T02:25:04.114516+00:00",
+    "topic": "Definition of clinical experience",
+    "claim_a": "Volunteering at a hospital to assist nurses with supplies, managing patient charts, and discharging patients (wheelchair transport) is considered clinical [1].",
+    "claim_b": "Volunteering at a hospital to assist nurses with supplies, managing patient charts, and discharging patients (wheelchair transport) is not clinical because the student is not directly treating or interacting with patients [1].",
+    "source_a": "sources/reddit/r-premed/questions-on-ec-clinical-volunteering-vs-shadowing.md",
+    "source_b": "sources/reddit/r-premed/questions-on-ec-clinical-volunteering-vs-shadowing.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:25:04.114516+00:00",
+    "topic": "Definition of clinical experience",
+    "claim_a": "Working as a COVID-19 tester, involving performing nasal swabs on patients under the supervision of an RN, can be considered a clinical experience [1].",
+    "claim_b": "Working as a COVID-19 tester, involving performing nasal swabs on patients under the supervision of an RN, is in a gray area for clinical experience [1].",
+    "source_a": "sources/reddit/r-premed/questions-on-ec-clinical-volunteering-vs-shadowing.md",
+    "source_b": "sources/reddit/r-premed/questions-on-ec-clinical-volunteering-vs-shadowing.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:26:08.679070+00:00",
+    "topic": "Scope and duration of score rigging in Japanese medical schools",
+    "claim_a": "Japan's medical schools have quietly rigged exam scores for more than a decade to keep women out of school [1].",
+    "claim_b": "This happened back in 2018, they lost funding for a year. Apparently it has improved since then but I\u2019m not sure by how much [1].",
+    "source_a": "sources/reddit/r-mcat/japans-medical-schools-have-quietly-rigged-exam-scores-for-more-than-a-decade-to.md",
+    "source_b": "sources/reddit/r-mcat/japans-medical-schools-have-quietly-rigged-exam-scores-for-more-than-a-decade-to.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:26:08.679070+00:00",
+    "topic": "Number of Japanese medical schools involved in score rigging",
+    "claim_a": "Japan's medical schools have quietly rigged exam scores for more than a decade to keep women out of school [1].",
+    "claim_b": "Medical **School** not **Schools**, this situation is extremely messed up but (and ik you're not the op) but be careful when blanket statementing all schools when in reality its just one. (not to say the others are innocent of this but) [1].",
+    "source_a": "sources/reddit/r-mcat/japans-medical-schools-have-quietly-rigged-exam-scores-for-more-than-a-decade-to.md",
+    "source_b": "sources/reddit/r-mcat/japans-medical-schools-have-quietly-rigged-exam-scores-for-more-than-a-decade-to.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:26:36.275504+00:00",
+    "topic": "Value of a PhD for medical school applications",
+    "claim_a": "A PhD would set me apart from other applicants [1].",
+    "claim_b": "A PhD might be impressive but it won't substitute for clinical experience and a good MCAT score [1].",
+    "source_a": "sources/reddit/r-premed/scribing-vs-phd-vs-2nd-ms.md",
+    "source_b": "sources/reddit/r-premed/scribing-vs-phd-vs-2nd-ms.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:26:36.275504+00:00",
+    "topic": "Timing of research focus for medical school vs. residency",
+    "claim_a": "Some believe a PhD would set me apart from other applicants [1].",
+    "claim_b": "Save the research for residency applications! [1]",
+    "source_a": "sources/reddit/r-premed/scribing-vs-phd-vs-2nd-ms.md",
+    "source_b": "sources/reddit/r-premed/scribing-vs-phd-vs-2nd-ms.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:27:04.791006+00:00",
+    "topic": "International student admissions to US/Canadian medical schools with a non-US bachelor's degree",
+    "claim_a": "It may be possible for international students with an Australian bachelor's degree to apply to medical school in the US or Canada, depending on the school.",
+    "claim_b": "It is extremely unlikely for international students with an Australian bachelor's degree to apply to medical school in the US or Canada, as most MD schools require a degree from a US institution.",
+    "source_a": "sources/reddit/r-mcat/can-an-international-students-with-a-australian-bachelors-degree-apply-for-medic.md",
+    "source_b": "sources/reddit/r-mcat/can-an-international-students-with-a-australian-bachelors-degree-apply-for-medic.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:27:46.224973+00:00",
+    "topic": "Timing of application components",
+    "claim_a": "It may be advisable to wait until the next application cycle if the MCAT is scheduled for August, as this is considered late [2].",
+    "claim_b": "Asking a professor for a letter of recommendation in April for the same year might be considered late [3].",
+    "source_a": "sources/reddit/r-premed/just-graduated-and-could-use-some-guidance-or-advice-to-get-myself-on-the-right.md",
+    "source_b": "sources/reddit/r-mcat/advice-for-the-upcoming-20262027-cycle-from-a-type-a-resident.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:28:16.325606+00:00",
+    "topic": "Competitiveness of Law School vs. Medical School Admissions",
+    "claim_a": "Law school admissions are easier than medical school admissions.",
+    "claim_b": "Law school is more competitive once admitted, whereas medical school is more competitive before admission.",
+    "source_a": "sources/reddit/r-mcat/if-med-school-doesnt-work-out-you-can-always-be-a-lawyer.md",
+    "source_b": "sources/reddit/r-mcat/if-med-school-doesnt-work-out-you-can-always-be-a-lawyer.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:28:16.325606+00:00",
+    "topic": "Difficulty Comparison of LSAT and MCAT",
+    "claim_a": "The LSAT is easy compared to the MCAT.",
+    "claim_b": "The LSAT is a middle-school test compared to the MCAT.",
+    "source_a": "sources/reddit/r-mcat/if-med-school-doesnt-work-out-you-can-always-be-a-lawyer.md",
+    "source_b": "sources/reddit/r-mcat/if-med-school-doesnt-work-out-you-can-always-be-a-lawyer.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:31:00.920201+00:00",
+    "topic": "Yield protection for high-stat applicants",
+    "claim_a": "High-stat applicants with MCATs in the ~10 percentile at certain schools may be yield-protected from lower-tier schools and not have sufficient grades for schools they interview at.",
+    "claim_b": "It is a myth that high-stat applicants (520s+/3.9s+) get yield-protected frequently; most with these stats get into 0-2 T20 schools and more mid-tier schools. Yield protection can happen at mid/low tiers, but not enough to justify mostly applying to T30s.",
+    "source_a": "sources/reddit/r-premed/525379-sankey-of-disappointment-the-re-up.md",
+    "source_b": "sources/reddit/r-premed/525379-sankey-of-disappointment-the-re-up.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:31:00.920201+00:00",
+    "topic": "Reason for non-acceptance of high-stat applicant",
+    "claim_a": "An applicant with a 525 MCAT and 3.79 GPA was yield-protected from lower schools and did not have grades for schools interviewed at, suggesting a 'weird gap'.",
+    "claim_b": "An applicant with a 525 MCAT and 3.79 GPA was not yield-protected, as their school list was almost all T30s, and they were not accepted to those schools.",
+    "source_a": "sources/reddit/r-premed/525379-sankey-of-disappointment-the-re-up.md",
+    "source_b": "sources/reddit/r-premed/525379-sankey-of-disappointment-the-re-up.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:31:03.656518+00:00",
+    "topic": "MCAT score suitability for MD programs",
+    "claim_a": "MCAT score of 507 is fine.",
+    "claim_b": "May want to retake the MCAT if focused on MD.",
+    "source_a": "sources/reddit/r-premed/unsuccessful-match-day-next-steps.md",
+    "source_b": "sources/reddit/r-premed/unsuccessful-match-day-next-steps.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:34:00.409928+00:00",
+    "topic": "AAMC PREview Exam Purpose",
+    "claim_a": "The AAMC PREview exam is a situational judgment test designed to evaluate professionalism, soft skills, and non-academic qualifications.",
+    "claim_b": "The AAMC PREview exam is a situational judgment test designed to evaluate professionalism, soft skills, and non-academic qualifications.",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/2026-2027-aamc-preview-exam-dates.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/2026-2027-aamc-preview-exam-dates.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:34:46.808799+00:00",
+    "topic": "Importance of medical school reputation for residency matching",
+    "claim_a": "It doesn't matter where you go to medical school.",
+    "claim_b": "The reputation of a medical school can play a significant role in residency program acceptance.",
+    "source_a": "sources/reddit/r-premed/it-doesnt-matter-where-you-go-to-medical-school-an-oversimplification-and-misrep.md",
+    "source_b": "sources/reddit/r-premed/it-doesnt-matter-where-you-go-to-medical-school-an-oversimplification-and-misrep.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:34:46.808799+00:00",
+    "topic": "Relevance of medical school choice for career path",
+    "claim_a": "If you just want to be a doctor and save lives; then no it doesn\u2019t matter.",
+    "claim_b": "The importance of the medical school attended increases if one desires to enter the 'rat race' of academics as an attending physician.",
+    "source_a": "sources/reddit/r-premed/it-doesnt-matter-where-you-go-to-medical-school-an-oversimplification-and-misrep.md",
+    "source_b": "sources/reddit/r-premed/it-doesnt-matter-where-you-go-to-medical-school-an-oversimplification-and-misrep.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:35:00.724685+00:00",
+    "topic": "Number of Japanese medical schools involved in rigging exam scores",
+    "claim_a": "Japan's medical schools have quietly rigged exam scores for more than a decade to keep women out of school [1].",
+    "claim_b": "This situation is extremely messed up but be careful when blanket statementing all schools when in reality its just one [1].",
+    "source_a": "sources/reddit/r-mcat/japans-medical-schools-have-quietly-rigged-exam-scores-for-more-than-a-decade-to.md",
+    "source_b": "sources/reddit/r-mcat/japans-medical-schools-have-quietly-rigged-exam-scores-for-more-than-a-decade-to.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:42:15.332316+00:00",
+    "topic": "Comparison of LSAT and MCAT difficulty",
+    "claim_a": "The LSAT is significantly easier than the MCAT [2].",
+    "claim_b": "The LSAT and MCAT are not the same; the MCAT is way worse [2].",
+    "source_a": "sources/reddit/r-mcat/if-med-school-doesnt-work-out-you-can-always-be-a-lawyer.md",
+    "source_b": "sources/reddit/r-mcat/if-med-school-doesnt-work-out-you-can-always-be-a-lawyer.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:42:15.332316+00:00",
+    "topic": "Competitiveness of law school vs. medical school",
+    "claim_a": "Law school is more competitive once you get into the actual school, whereas med school is more competitive before admission [2].",
+    "claim_b": "This is just what I've heard, though. Anyways, both are hard jobs that require a lot of skill and intelligence to do well [2].",
+    "source_a": "sources/reddit/r-mcat/if-med-school-doesnt-work-out-you-can-always-be-a-lawyer.md",
+    "source_b": "sources/reddit/r-mcat/if-med-school-doesnt-work-out-you-can-always-be-a-lawyer.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:45:08.242444+00:00",
+    "topic": "General Chemistry Requirements",
+    "claim_a": "It is absolutely required for medical schools to have 1 semester of gen chem (with lab), 1 semester of orgo chem (with lab), and 1 semester of very basic level biochemistry (without lab).",
+    "claim_b": "It's pretty sure it's a hard requirement to have 2 semesters of gen chem, at least one.",
+    "source_a": "sources/reddit/r-mcat/need-advice-on-medical-school-application-process.md",
+    "source_b": "sources/reddit/r-mcat/need-advice-on-medical-school-application-process.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:45:55.205020+00:00",
+    "topic": "Importance of Medical School Rankings",
+    "claim_a": "Rankings are still important and shift public perception of the prestige of institutions [2].",
+    "claim_b": "Rankings don't matter at all [2].",
+    "source_a": "sources/reddit/r-premed/2025-updated-medical-school-rankings-from-admit-thoughts.md",
+    "source_b": "sources/reddit/r-premed/2025-updated-medical-school-rankings-from-admit-thoughts.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:45:55.205020+00:00",
+    "topic": "Authority and Relevance of Medical School Rankings",
+    "claim_a": "Rankings do not have any real authority amongst the people who matter (PDs or schools) [2].",
+    "claim_b": "Rankings do a good job at reflecting the lay prestige of medical schools, which is what premeds mainly want to know [2].",
+    "source_a": "sources/reddit/r-premed/2025-updated-medical-school-rankings-from-admit-thoughts.md",
+    "source_b": "sources/reddit/r-premed/2025-updated-medical-school-rankings-from-admit-thoughts.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:47:42.306000+00:00",
+    "topic": "Value of pre-medical work experience for residency applications",
+    "claim_a": "Work experience during pre-medical years is generally not considered by residency programs, with the exception of research.",
+    "claim_b": "Having the Derm MA experience would benefit only in tie-breaker situations.",
+    "source_a": "sources/reddit/r-premed/will-working-as-a-derm-ma-as-a-pre-med-help-with-residency-applications-someday.md",
+    "source_b": "sources/reddit/r-premed/will-working-as-a-derm-ma-as-a-pre-med-help-with-residency-applications-someday.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:47:42.306000+00:00",
+    "topic": "Value of pre-medical work experience for residency applications",
+    "claim_a": "Work experience during pre-medical years is generally not considered by residency programs, with the exception of research.",
+    "claim_b": "It isn't 'helpful' for residency apps, but it can give you early exposure to figure out if derm is something that genuinely interests you.",
+    "source_a": "sources/reddit/r-premed/will-working-as-a-derm-ma-as-a-pre-med-help-with-residency-applications-someday.md",
+    "source_b": "sources/reddit/r-premed/will-working-as-a-derm-ma-as-a-pre-med-help-with-residency-applications-someday.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:49:50.248690+00:00",
+    "topic": "Medical School List Changes",
+    "claim_a": "Initial medical school list included U of Vermont [1].",
+    "claim_b": "U of Vermont was removed from the medical school list [1].",
+    "source_a": "sources/reddit/r-premed/school-list-expansion.md",
+    "source_b": "sources/reddit/r-premed/school-list-expansion.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:49:50.248690+00:00",
+    "topic": "Medical School List Changes",
+    "claim_a": "Initial medical school list included U of Illinois [1].",
+    "claim_b": "U of Illinois was removed from the medical school list [1].",
+    "source_a": "sources/reddit/r-premed/school-list-expansion.md",
+    "source_b": "sources/reddit/r-premed/school-list-expansion.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:55:57.505069+00:00",
+    "topic": "Credibility/Competitiveness of Research Profile",
+    "claim_a": "2600 hours of research and 7 high impact publications as a junior are hard to believe.",
+    "claim_b": "The research profile is insane and very competitive for even T5 programs, with 7 publications being a ton and Nature and Science being huge.",
+    "source_a": "sources/reddit/r-premed/advice-to-get-into-t10-medical-schools-for-student-coming-out-of-community-colle.md",
+    "source_b": "sources/reddit/r-premed/advice-to-get-into-t10-medical-schools-for-student-coming-out-of-community-colle.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:56:02.423131+00:00",
+    "topic": "Effectiveness of flashcards for MCAT learning",
+    "claim_a": "Everyone says you can't learn from flashcards.",
+    "claim_b": "I learned everything from flashcards. I never once opened a textbook, or used khan academy.",
+    "source_a": "sources/reddit/r-mcat/522-against-medical-advice-my-detailed-guide.md",
+    "source_b": "sources/reddit/r-mcat/522-against-medical-advice-my-detailed-guide.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:56:02.423131+00:00",
+    "topic": "Use of Khan Academy for MCAT preparation",
+    "claim_a": "The only things I leaned on were: The full Milesdown Anki deck. A few Khan Academy videos here and there. That\u2019s it.",
+    "claim_b": "I never once opened a textbook, or used khan academy.",
+    "source_a": "sources/reddit/r-mcat/my-story-through-struggle-strategy-and-growth-503-gt-510-gt-515.md",
+    "source_b": "sources/reddit/r-mcat/522-against-medical-advice-my-detailed-guide.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T02:56:38.874345+00:00",
+    "topic": "International student admissions",
+    "claim_a": "Some medical schools may accept international students on a case-by-case basis.",
+    "claim_b": "Most MD schools require applicants to have a degree from a US institution.",
+    "source_a": "sources/reddit/r-mcat/can-an-international-students-with-a-australian-bachelors-degree-apply-for-medic.md",
+    "source_b": "sources/reddit/r-mcat/can-an-international-students-with-a-australian-bachelors-degree-apply-for-medic.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T04:58:08.414147+00:00",
+    "topic": "Total number of cards in Anking's !Shelf tag",
+    "claim_a": "The Anking '!Shelf' tag in Anki v12 contains 12,000 cards when summing all rotation tags.",
+    "claim_b": "Online claims suggest approximately 9,000 'no-dupes' cards across all rotations from the Anking '!Shelf' tag.",
+    "source_a": "sources/reddit/r-medicalschoolanki/how-many-cards-in-anking-shelf-tag.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/how-many-cards-in-anking-shelf-tag.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T04:58:09.740326+00:00",
+    "topic": "Total number of Anking 'no_dupes' cards in the '!Shelf' tag",
+    "claim_a": "The total number of 'no_dupes' cards across all rotations from the '!Shelf' tag is approximately 12,000.",
+    "claim_b": "The total number of 'no_dupes' cards across all rotations from the '!Shelf' tag is around 9,000.",
+    "source_a": "sources/reddit/r-medicalschoolanki/how-many-cards-in-anking-shelf-tag.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/how-many-cards-in-anking-shelf-tag.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T04:58:12.710815+00:00",
+    "topic": "MCAT retake rates",
+    "claim_a": "Approximately 62-65% of students retake the MCAT.",
+    "claim_b": "39% of MCAT test-takers retake the exam, with median improvement of 3 points.",
+    "source_a": "sources/reddit/r-mcat/anxiety-leading-to-wrong-answers-advice-please.md",
+    "source_b": "sources/reddit/r-mcat/shoutout-to-all-the-people-studying-for-the-mcat-with-mental-health-issues.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:00:36.279144+00:00",
+    "topic": "Target Step 2 score for California IM programs",
+    "claim_a": "Aim higher than 250s if California is your goal [2].",
+    "claim_b": "Expect higher during actual Step 2 (250s is what I\u2019m aiming for) [2].",
+    "source_a": "sources/reddit/r-medicalschool/matching-californiaboston-im-programs-with-minimal-research.md",
+    "source_b": "sources/reddit/r-medicalschool/matching-californiaboston-im-programs-with-minimal-research.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:03:06.295216+00:00",
+    "topic": "Allowing unmatched medical students to work as PAs",
+    "claim_a": "Allowing unmatched MDs and DOs to work as PAs while reapplying is a good idea to prevent hyper-competitive specialties from soft-requiring PA years.",
+    "claim_b": "Allowing unmatched MDs and DOs to work as PAs is a bad idea because it will create 'gap years' for residency applications and lead to an arms race for competitiveness, potentially requiring two years as an ortho PA equivalent for ortho residency.",
+    "source_a": "sources/reddit/r-medicalschool/how-would-you-build-a-new-match-process.md",
+    "source_b": "sources/reddit/r-medicalschool/how-would-you-build-a-new-match-process.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:05:14.428802+00:00",
+    "topic": "Impact of low MCAT scores on interview invitations",
+    "claim_a": "A 496 MCAT score is considered very difficult for medical school admission [2].",
+    "claim_b": "An interview was obtained with a 499 MCAT score [2].",
+    "source_a": "sources/reddit/r-mcat/is-this-score-a-red-flag-for-medical-schools-is-it-going-to-severely-hurt-my-cha.md",
+    "source_b": "sources/reddit/r-mcat/is-this-score-a-red-flag-for-medical-schools-is-it-going-to-severely-hurt-my-cha.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:05:14.428802+00:00",
+    "topic": "Impact of low MCAT scores on interview invitations",
+    "claim_a": "A 496 MCAT score is considered very difficult for medical school admission [2].",
+    "claim_b": "3 interviews were obtained with a 497 MCAT score [2].",
+    "source_a": "sources/reddit/r-mcat/is-this-score-a-red-flag-for-medical-schools-is-it-going-to-severely-hurt-my-cha.md",
+    "source_b": "sources/reddit/r-mcat/is-this-score-a-red-flag-for-medical-schools-is-it-going-to-severely-hurt-my-cha.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:05:14.428802+00:00",
+    "topic": "Impact of low MCAT scores on offers",
+    "claim_a": "A 496 MCAT score is considered very difficult for medical school admission [2].",
+    "claim_b": "A 496 MCAT score led to a possible offer [2].",
+    "source_a": "sources/reddit/r-mcat/is-this-score-a-red-flag-for-medical-schools-is-it-going-to-severely-hurt-my-cha.md",
+    "source_b": "sources/reddit/r-mcat/is-this-score-a-red-flag-for-medical-schools-is-it-going-to-severely-hurt-my-cha.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:05:14.428802+00:00",
+    "topic": "Medical school acceptance with multiple MCAT retakes",
+    "claim_a": "Some medical schools may average all MCAT scores [2].",
+    "claim_b": "An individual was accepted into an MD program after taking the MCAT four times [1].",
+    "source_a": "sources/reddit/r-mcat/is-this-score-a-red-flag-for-medical-schools-is-it-going-to-severely-hurt-my-cha.md",
+    "source_b": "sources/reddit/r-mcat/dont-give-up.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:05:21.679020+00:00",
+    "topic": "Allowing unmatched medical students to work as PAs while reapplying",
+    "claim_a": "Allowing unmatched MDs and DOs to work as PAs while reapplying is a good idea to prevent hypercompetitive specialties from requiring PA years.",
+    "claim_b": "Allowing unmatched MDs and DOs to work as PAs or similar roles while reapplying is a bad idea that would create 'gap years' for residency applications and lead to an arms race for competitiveness, similar to how gap years became common for medical school applications.",
+    "source_a": "sources/reddit/r-medicalschool/how-would-you-build-a-new-match-process.md",
+    "source_b": "sources/reddit/r-medicalschool/how-would-you-build-a-new-match-process.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:05:57.324327+00:00",
+    "topic": "Disclosure of mental health information to medical schools",
+    "claim_a": "Disclosing test anxiety and dissociation is a strategy to explain MCAT scores and potential stress responses to ADCOMs.",
+    "claim_b": "Disclosing test anxiety and dissociation may have been a red flag depending on the school.",
+    "source_a": "sources/reddit/r-premed/radio-silence-of-ii-need-honest-critique.md",
+    "source_b": "sources/reddit/r-premed/radio-silence-of-ii-need-honest-critique.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:05:57.324327+00:00",
+    "topic": "Disclosure of mental health information to medical schools",
+    "claim_a": "Disclosing test anxiety and dissociation is a strategy to explain MCAT scores and potential stress responses to ADCOMs.",
+    "claim_b": "Do not disclose anything mental illness/accommodations/learning disability wise.",
+    "source_a": "sources/reddit/r-premed/radio-silence-of-ii-need-honest-critique.md",
+    "source_b": "sources/reddit/r-premed/radio-silence-of-ii-need-honest-critique.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:06:17.992859+00:00",
+    "topic": "Allowing unmatched medical students to work as PAs while reapplying",
+    "claim_a": "Allowing unmatched MDs and DOs to work as PAs while reapplying is a good idea to prevent hypercompetitive specialties from soft-requiring PA years.",
+    "claim_b": "Allowing unmatched MDs and DOs to work as PAs or similar roles for a year or two is a bad idea, as it will create 'gap years' for residency applications and lead to an arms race for competitiveness, similar to how gap years became common for medical school applications.",
+    "source_a": "sources/reddit/r-medicalschool/how-would-you-build-a-new-match-process.md",
+    "source_b": "sources/reddit/r-medicalschool/how-would-you-build-a-new-match-process.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:06:54.973459+00:00",
+    "topic": "Total number of 'no-dupes' cards in Anking's !Shelf tag",
+    "claim_a": "The total amount of 'no-dupes' cards across all rotations from the '!Shelf' tag is approximately 9,000.",
+    "claim_b": "Summing up all tags within the '!Shelf' tag resulted in 12,000 cards.",
+    "source_a": "sources/reddit/r-medicalschoolanki/how-many-cards-in-anking-shelf-tag.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/how-many-cards-in-anking-shelf-tag.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:07:58.767746+00:00",
+    "topic": "MCAT Physics Difficulty",
+    "claim_a": "Physics is overrated on the MCAT, requiring only surface-level knowledge of common questions and memorizing equations/basic theory.",
+    "claim_b": "Physics knowledge for the MCAT can be surface-level, focusing on memorizing equations and basic theory, as complex calculations are unlikely without a calculator.",
+    "source_a": "sources/reddit/r-mcat/i-got-a-522-heres-some-shit-i-wish-i-knew-at-the-beginning-of-this-journey.md",
+    "source_b": "sources/reddit/r-mcat/509-gt-522-in-27-days-with-basically-zero-physics-or-psychsoc-background-linked.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T05:08:35.938503+00:00",
+    "topic": "Total number of Anking 'no_dupes' cards",
+    "claim_a": "The total number of Anking 'no_dupes' cards across all rotations under the '!Shelf' tag is approximately 12,000.",
+    "claim_b": "The total number of Anking 'no_dupes' cards across all rotations is around 9,000.",
+    "source_a": "sources/reddit/r-medicalschoolanki/how-many-cards-in-anking-shelf-tag.md",
+    "source_b": "sources/reddit/r-medicalschoolanki/how-many-cards-in-anking-shelf-tag.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T07:10:58.301315+00:00",
+    "topic": "Impact of Spanish fluency on medical school admissions",
+    "claim_a": "Being fluent in Spanish provides a significant admissions advantage, especially for schools in areas with high Hispanic populations and due to DEI considerations.",
+    "claim_b": "There is no appreciable admissions advantage to being bi/multilingual for medical school admissions.",
+    "source_a": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "source_b": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T07:11:01.132328+00:00",
+    "topic": "Impact of Spanish fluency on medical school admissions",
+    "claim_a": "Being fluent in Spanish may have a positive impact on medical school admissions [1].",
+    "claim_b": "There is no appreciable admissions advantage to being bi/multilingual in medical school admissions [1].",
+    "source_a": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "source_b": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T07:11:01.132328+00:00",
+    "topic": "Impact of Spanish fluency on medical school admissions",
+    "claim_a": "Being fluent in Spanish may have a positive impact on medical school admissions, particularly for schools in areas with high Hispanic populations [1].",
+    "claim_b": "Simply speaking Spanish? Probably not. Like if you are from Spain and therefore not URM - probbaly won\u2019t help much [1].",
+    "source_a": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "source_b": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T07:11:32.082011+00:00",
+    "topic": "Syphilis lesion presentation",
+    "claim_a": "Syphilis lesions are typically described as painful [1].",
+    "claim_b": "Buzzwords for syphilis are not always accurate; syphilis can present as painful lesions [1].",
+    "source_a": "sources/reddit/r-medicalschool/genital-lesion-flowchart.md",
+    "source_b": "sources/reddit/r-medicalschool/genital-lesion-flowchart.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T07:11:33.825942+00:00",
+    "topic": "Impact of Spanish fluency on medical school admissions",
+    "claim_a": "Being fluent in Spanish may have a positive impact on medical school admissions [1].",
+    "claim_b": "There is no appreciable admissions advantage to being bi/multilingual [1].",
+    "source_a": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "source_b": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T07:12:07.598867+00:00",
+    "topic": "Impact of Spanish fluency on medical school admissions",
+    "claim_a": "Being fluent in Spanish may have a positive impact on medical school admissions, particularly for schools in areas with high Hispanic populations [1].",
+    "claim_b": "There is no appreciable admissions advantage to being bi/multilingual [1].",
+    "source_a": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "source_b": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T07:12:07.598867+00:00",
+    "topic": "Impact of Spanish fluency on medical school admissions",
+    "claim_a": "Being fluent in Spanish may have a positive impact on medical school admissions [1].",
+    "claim_b": "Simply speaking Spanish? Probably not. [1]",
+    "source_a": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "source_b": "sources/reddit/r-premed/does-being-fluent-in-spanish-help-with-med-school-admission.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T07:14:24.741186+00:00",
+    "topic": "Interview timelines for the 2024-2025 admissions cycle",
+    "claim_a": "Interviews for the 2024-2025 cycle for fall 2025 admissions are completely done by May [1].",
+    "claim_b": "An applicant received an interview in early May after being placed on a pre-interview waitlist in November [1].",
+    "source_a": "sources/reddit/r-premed/still-havent-heard-from-8-medical-schools-is-the-2024-2025-cycle-for-fall-2025-a.md",
+    "source_b": "sources/reddit/r-premed/still-havent-heard-from-8-medical-schools-is-the-2024-2025-cycle-for-fall-2025-a.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T11:21:15.881893+00:00",
+    "topic": "Asian applicant acceptance rates",
+    "claim_a": "Asian applicants have an acceptance rate of 50.5%.",
+    "claim_b": "Asian applicants have an acceptance rate of 44.5%.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/medical-school-acceptance-rates-by-race-2026-does-ethnicity-play-a-role.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/why-its-harder-for-asians-to-get-into-med-school.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T11:21:15.881893+00:00",
+    "topic": "Highest acceptance rates by racial group",
+    "claim_a": "Asian, White, and American Indian/Alaska Native applicants have the highest acceptance rates.",
+    "claim_b": "White applicants have the highest acceptance rate of any major racial group at 47.2%, followed by Asian applicants at 44.5%.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/medical-school-acceptance-rates-by-race-2026-does-ethnicity-play-a-role.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/why-its-harder-for-asians-to-get-into-med-school.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T11:21:18.501347+00:00",
+    "topic": "Depth of understanding HSV-1/HSV-2 ganglia tropism",
+    "claim_a": "HSV-1 and HSV-2 have distinct ganglia preferences due to differences in gene expression and neuron characteristics.",
+    "claim_b": "It\u2019s the classic association, don\u2019t break ur brain going any deeper than that.",
+    "source_a": "sources/reddit/r-medicalschool/why-is-hsv-1-considered-oral-herpes-and-hsv-2-genital.md",
+    "source_b": "sources/reddit/r-medicalschool/why-is-hsv-1-considered-oral-herpes-and-hsv-2-genital.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T15:27:38.413471+00:00",
+    "topic": "UWorld usage timeline",
+    "claim_a": "It is suggested to let UWorld subscriptions expire and focus on AAMC materials closer to the test date.",
+    "claim_b": "Using UWorld for content review by doing untimed tutor mode blocks of 59 questions and reviewing each question immediately is a strategy.",
+    "source_a": "sources/reddit/r-mcat/in-desperate-need-of-help-testing-425-no-study-time.md",
+    "source_b": "sources/reddit/r-mcat/guide-to-518-as-a-certified-party-girl-working-full-time.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T15:27:38.413471+00:00",
+    "topic": "Importance of CARS study",
+    "claim_a": "The CARS section of AAMC materials is considered more translatable to the actual exam.",
+    "claim_b": "Some individuals did not touch the CARS section of their study materials.",
+    "source_a": "sources/reddit/r-mcat/in-desperate-need-of-help-testing-425-no-study-time.md",
+    "source_b": "sources/reddit/r-mcat/guide-to-518-as-a-certified-party-girl-working-full-time.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T15:27:46.340597+00:00",
+    "topic": "MCAT CARS preparation strategy",
+    "claim_a": "Focus on AAMC CARS as it is more translatable [1].",
+    "claim_b": "Did not touch CARS during preparation [2].",
+    "source_a": "sources/reddit/r-mcat/in-desperate-need-of-help-testing-425-no-study-time.md",
+    "source_b": "sources/reddit/r-mcat/guide-to-518-as-a-certified-party-girl-working-full-time.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T15:28:01.597366+00:00",
+    "topic": "UWorld usage strategy close to test date",
+    "claim_a": "It is suggested to let the UWorld subscription expire and focus on AAMC materials as the test date approaches [1].",
+    "claim_b": "Using UWorld for content review by doing blocks of 59 questions untimed in tutor mode, and reviewing each question immediately after answering, is a method that worked for one user [2].",
+    "source_a": "sources/reddit/r-mcat/in-desperate-need-of-help-testing-425-no-study-time.md",
+    "source_b": "sources/reddit/r-mcat/guide-to-518-as-a-certified-party-girl-working-full-time.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T17:28:29.049080+00:00",
+    "topic": "Impact of reapplication status on admissions",
+    "claim_a": "Other premed resources may tell you it doesn\u2019t matter if you are a reapplicant [1].",
+    "claim_b": "All things being equal, if you take two identical applicants, one being a reapplicant and the other being a first-time applicant, the first-time applicant has the advantage [1].",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/2026-reapplicant-guide-6-steps-to-reapplying-to-medical-school.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/2026-reapplicant-guide-6-steps-to-reapplying-to-medical-school.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T17:28:29.049080+00:00",
+    "topic": "Reapplication strategy",
+    "claim_a": "You have likely heard conflicting advice on how to proceed as a reapplicant from SDN or Reddit [1].",
+    "claim_b": "The first step as a reapplicant is to determine why you weren\u2019t accepted during your first medical school application cycle [1].",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/2026-reapplicant-guide-6-steps-to-reapplying-to-medical-school.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/2026-reapplicant-guide-6-steps-to-reapplying-to-medical-school.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T17:30:14.894833+00:00",
+    "topic": "Impact of reapplicant status on application advantage",
+    "claim_a": "Other premed resources may tell you it doesn\u2019t matter if you are a reapplicant [1].",
+    "claim_b": "If you take two identical applicants, one being a reapplicant and the other being a first-time applicant, the first-time applicant has the advantage [1].",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/2026-reapplicant-guide-6-steps-to-reapplying-to-medical-school.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/2026-reapplicant-guide-6-steps-to-reapplying-to-medical-school.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T17:30:14.894833+00:00",
+    "topic": "Reapplicant strategy",
+    "claim_a": "You have likely heard conflicting advice on how to proceed as a reapplicant from SDN or Reddit [1].",
+    "claim_b": "The first step as a reapplicant is to determine why you weren\u2019t accepted during your first medical school application cycle [1].",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/2026-reapplicant-guide-6-steps-to-reapplying-to-medical-school.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/2026-reapplicant-guide-6-steps-to-reapplying-to-medical-school.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:34:17.976304+00:00",
+    "topic": "MCAT C/P section difficulty relative to FL 6",
+    "claim_a": "The C/P section was harder than FL 6.",
+    "claim_b": "The C/P section was the easiest encountered.",
+    "source_a": "sources/reddit/r-mcat/320-testers.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:34:21.583455+00:00",
+    "topic": "MCAT CARS difficulty",
+    "claim_a": "The CARS section felt difficult to some test-takers [1].",
+    "claim_b": "CARS felt okay to one test-taker [1].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320-m.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:34:21.583455+00:00",
+    "topic": "MCAT P/S difficulty and content",
+    "claim_a": "The P/S section was perceived by some as not testing high-yield psych concepts and feeling more like a sociology CARS section [1].",
+    "claim_b": "One test-taker found the P/S section 'genuinely ridiculous' despite scoring well on FLs [1].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320-m.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:34:21.583455+00:00",
+    "topic": "MCAT format and FL 6 comparison",
+    "claim_a": "The 'modernized' MCAT format, as seen on FL 6, was present in the real test for some test-takers [1].",
+    "claim_b": "One test-taker was happy that the real MCAT did not feel like FL 6 and was significantly easier [1].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320-m.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:34:32.955102+00:00",
+    "topic": "Average age of medical school matriculation",
+    "claim_a": "The average age of matriculation is 24 [2].",
+    "claim_b": "The average age of matriculation is 25 [2].",
+    "source_a": "sources/reddit/r-premed/will-my-4-gap-years-before-matriculation-hurt-me-just-had-a-discouraging-fellows.md",
+    "source_b": "sources/reddit/r-premed/will-my-4-gap-years-before-matriculation-hurt-me-just-had-a-discouraging-fellows.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:34:32.955102+00:00",
+    "topic": "Average age of medical school matriculation",
+    "claim_a": "The average age of matriculation is 25 [2].",
+    "claim_b": "The average age of matriculation is 25 [2].",
+    "source_a": "sources/reddit/r-premed/will-my-4-gap-years-before-matriculation-hurt-me-just-had-a-discouraging-fellows.md",
+    "source_b": "sources/reddit/r-premed/will-my-4-gap-years-before-matriculation-hurt-me-just-had-a-discouraging-fellows.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:35:15.727004+00:00",
+    "topic": "Average age of medical school matriculation",
+    "claim_a": "The average age of matriculation for medical students is 24.",
+    "claim_b": "The average age of matriculation for medical students is 25.",
+    "source_a": "sources/reddit/r-premed/will-my-4-gap-years-before-matriculation-hurt-me-just-had-a-discouraging-fellows.md",
+    "source_b": "sources/reddit/r-premed/will-my-4-gap-years-before-matriculation-hurt-me-just-had-a-discouraging-fellows.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Difficulty of C/P section on March 20th MCAT",
+    "claim_a": "The C/P section of the March 20th MCAT was harder than FL6 [5].",
+    "claim_b": "The C/P section of the March 20th MCAT was the easiest [5].",
+    "source_a": "sources/reddit/r-mcat/320-testers.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Difficulty of C/P section on March 20th MCAT",
+    "claim_a": "The C/P section of the March 20th MCAT was the worst [4].",
+    "claim_b": "The C/P section of the March 20th MCAT was the easiest [5].",
+    "source_a": "sources/reddit/r-mcat/320.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Difficulty of CARS section on March 20th MCAT",
+    "claim_a": "The CARS section of the March 20th MCAT was difficult [4].",
+    "claim_b": "CARS was CARS as usual [4].",
+    "source_a": "sources/reddit/r-mcat/320.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Difficulty of CARS section on March 20th MCAT",
+    "claim_a": "The CARS section of the March 20th MCAT was difficult [4].",
+    "claim_b": "CARS was 'diabolical' [5].",
+    "source_a": "sources/reddit/r-mcat/320.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Difficulty of CARS section on March 20th MCAT",
+    "claim_a": "The CARS section of the March 20th MCAT was difficult [4].",
+    "claim_b": "CARS was okay [2].",
+    "source_a": "sources/reddit/r-mcat/320.md",
+    "source_b": "sources/reddit/r-mcat/320-m.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Nature of P/S section on March 20th MCAT",
+    "claim_a": "The P/S section of the March 20th MCAT had 'a bunch of bs' [4].",
+    "claim_b": "The P/S section of the March 20th MCAT was 'meh' [4].",
+    "source_a": "sources/reddit/r-mcat/320.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Nature of P/S section on March 20th MCAT",
+    "claim_a": "The P/S section of the March 20th MCAT had 'a bunch of bs' [4].",
+    "claim_b": "The P/S section of the March 20th MCAT was on the harder side with ambiguity [5].",
+    "source_a": "sources/reddit/r-mcat/320.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Nature of P/S section on March 20th MCAT",
+    "claim_a": "The P/S section of the March 20th MCAT did not test high-yield psych concepts and felt like a sociology CARS section [2].",
+    "claim_b": "The P/S section of the March 20th MCAT was 'meh' [4].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Nature of P/S section on March 20th MCAT",
+    "claim_a": "The P/S section of the March 20th MCAT did not test high-yield psych concepts and felt like a sociology CARS section [2].",
+    "claim_b": "The P/S section of the March 20th MCAT was on the harder side with ambiguity [5].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:05.597145+00:00",
+    "topic": "Nature of P/S section on March 20th MCAT",
+    "claim_a": "The P/S section of the March 20th MCAT did not test high-yield psych concepts and felt like a sociology CARS section [2].",
+    "claim_b": "The P/S section of the March 20th MCAT was tough [4].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:28.231128+00:00",
+    "topic": "Difficulty of C/P section",
+    "claim_a": "Some test-takers found the C/P section to be tough, with lots of physics and orgo [2].",
+    "claim_b": "Some test-takers found the C/P section to be the easiest they had encountered [5].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:28.231128+00:00",
+    "topic": "Difficulty of C/P section relative to FL6",
+    "claim_a": "Some test-takers found the C/P section to be harder than FL6 [5].",
+    "claim_b": "Some test-takers found the C/P section to be the easiest they had encountered [5].",
+    "source_a": "sources/reddit/r-mcat/320-testers.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:28.231128+00:00",
+    "topic": "Difficulty of CARS section",
+    "claim_a": "Some test-takers found the CARS section to be difficult [2, 4].",
+    "claim_b": "Some test-takers found the CARS section to be easy and hard at the same time [4].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:28.231128+00:00",
+    "topic": "Difficulty of P/S section",
+    "claim_a": "Some test-takers found the P/S section to be difficult or 'ridiculous' [2, 4].",
+    "claim_b": "Some test-takers found the P/S section to be 'meh' [4].",
+    "source_a": "sources/reddit/r-mcat/320-m.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T21:36:29.444745+00:00",
+    "topic": "Difficulty of the 3/20 MCAT C/P section compared to FL 6",
+    "claim_a": "The C/P section of the 3/20 MCAT was harder than FL 6.",
+    "claim_b": "The C/P section of the 3/20 MCAT was the easiest C/P encountered.",
+    "source_a": "sources/reddit/r-mcat/320-testers.md",
+    "source_b": "sources/reddit/r-mcat/320-testers.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-20T23:36:55.461191+00:00",
+    "topic": "Importance of MCAT vs. overall application for admissions",
+    "claim_a": "The MCAT is the most important data point in the whole process, as it is the biggest indicator of STEP passing and score, and successfully completing medical school.",
+    "claim_b": "While a 516 MCAT was enough to get into most schools in 2024, the overall application and other factors are more important than MCAT score for overcoming reapplicant status.",
+    "source_a": "sources/reddit/r-premed/ive-always-wondered-but-would-med-schools-consider-low-stat-applicants-intereste.md",
+    "source_b": "sources/reddit/r-premed/is-going-from-a-516-to-a-522-mcat-enough-to-overcome-being-a-reapplicant.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:39:00.966160+00:00",
+    "topic": "Wake Forest School of Medicine U.S. News ranking status",
+    "claim_a": "Wake Forest School of Medicine is ranked #48 by U.S. News and World Report for Research in 2023.",
+    "claim_b": "Wake Forest declined to participate in U.S News rankings in 2025. It is currently unranked.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:39:36.393992+00:00",
+    "topic": "Wake Forest School of Medicine U.S. News Ranking",
+    "claim_a": "Wake Forest School of Medicine is ranked #48 by U.S. News and World Report for Research in 2023.",
+    "claim_b": "Wake Forest is currently unranked by U.S. News and World Report.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:39:36.393992+00:00",
+    "topic": "Wake Forest School of Medicine U.S. News Ranking",
+    "claim_a": "Wake Forest School of Medicine is ranked #80 by U.S. News and World Report for Primary Care in 2023.",
+    "claim_b": "Wake Forest is currently unranked by U.S. News and World Report.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:40:24.319598+00:00",
+    "topic": "Wake Forest School of Medicine U.S. News Ranking Status",
+    "claim_a": "Wake Forest School of Medicine is ranked #48 by U.S. News and World Report for Research in 2023.",
+    "claim_b": "Wake Forest declined to participate in U.S News rankings in 2025. It is currently unranked.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:41:34.749368+00:00",
+    "topic": "MCAT content predictability",
+    "claim_a": "Content on one exam is not indicative of specific content on any other.",
+    "claim_b": "Some test-takers found the Psych/Soc (PS) section of the MCAT to be the hardest, with passages resembling CARS and not always requiring specific PS knowledge.",
+    "source_a": "sources/reddit/r-mcat/320-drop-the-topics-you-remembered.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:41:38.250780+00:00",
+    "topic": "Wake Forest School of Medicine U.S. News Ranking Status",
+    "claim_a": "Wake Forest School of Medicine is ranked #48 by U.S. News and World Report for Research in 2023.",
+    "claim_b": "Wake Forest declined to participate in U.S News rankings in 2025. It is currently unranked.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:42:09.330106+00:00",
+    "topic": "MCAT C/P section content",
+    "claim_a": "Users describe their C/P section as phys-heavy.",
+    "claim_b": "Users describe their C/P section as orgo-heavy.",
+    "source_a": "sources/reddit/r-mcat/320-drop-the-topics-you-remembered.md",
+    "source_b": "sources/reddit/r-mcat/320-drop-the-topics-you-remembered.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:42:11.661627+00:00",
+    "topic": "MCAT content predictability",
+    "claim_a": "Content on one exam is not indicative of specific content on any other exam.",
+    "claim_b": "Some test-takers have found the Psych/Soc (PS) section to be the hardest, with passages that felt like CARs and questions that did not require specific PS knowledge.",
+    "source_a": "sources/reddit/r-mcat/320-drop-the-topics-you-remembered.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:42:11.661627+00:00",
+    "topic": "MCAT content predictability",
+    "claim_a": "Content on one exam is not indicative of specific content on any other exam.",
+    "claim_b": "Some test-takers found CARs passages easy but the questions difficult.",
+    "source_a": "sources/reddit/r-mcat/320-drop-the-topics-you-remembered.md",
+    "source_b": "sources/reddit/r-mcat/320.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:42:20.493110+00:00",
+    "topic": "Wake Forest School of Medicine U.S. News Ranking",
+    "claim_a": "Wake Forest School of Medicine is ranked #48 by U.S. News and World Report for research in 2023.",
+    "claim_b": "Wake Forest declined to participate in U.S News rankings in 2025. It is currently unranked.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T01:42:25.685114+00:00",
+    "topic": "Wake Forest School of Medicine U.S. News Ranking Status",
+    "claim_a": "Wake Forest School of Medicine is ranked #48 by U.S. News and World Report for Research (2023).",
+    "claim_b": "Wake Forest declined to participate in U.S News rankings in 2025. It is currently unranked.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/how-to-get-into-the-wake-forest-school-of-medicine-requirements-and-strategies.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:42:40.489262+00:00",
+    "topic": "Sufficiency of Pankow materials for MCAT P/S section",
+    "claim_a": "Pankow materials are not enough for the updated MCAT P/S section.",
+    "claim_b": "It was doable to get a 131 on the MCAT in January using only Pankow materials, though passages felt different.",
+    "source_a": "sources/reddit/r-mcat/erm-what-is-going-on-with-ps-now.md",
+    "source_b": "sources/reddit/r-mcat/erm-what-is-going-on-with-ps-now.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:43:07.008076+00:00",
+    "topic": "Possibility of matching into competitive specialties after failing Step 1",
+    "claim_a": "Matching into competitive specialties like dermatology, plastics, or orthopedic surgery is virtually impossible after failing Step 1 or a class [2].",
+    "claim_b": "One anecdote describes a partner who failed Step 1, took a 6-month leave of absence, and matched into an academic anesthesia program [2].",
+    "source_a": "sources/reddit/r-medicalschool/anyone-failed-step1-and-taken-an-loa-but-matched-into-a-competitive-specialtyort.md",
+    "source_b": "sources/reddit/r-medicalschool/anyone-failed-step1-and-taken-an-loa-but-matched-into-a-competitive-specialtyort.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:43:27.805256+00:00",
+    "topic": "Physician shortage projections",
+    "claim_a": "Counterpoints suggest agencies like the AAMC might be incentivized to inflate physician shortage numbers [1].",
+    "claim_b": "Other organizations may have more conservative estimates for physician shortages [1].",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/doctor-shortage-explained-187130-physician-shortage-by-2037.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/doctor-shortage-explained-187130-physician-shortage-by-2037.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:43:46.337325+00:00",
+    "topic": "Physician shortage projections",
+    "claim_a": "Agencies like the AAMC might be incentivized to inflate physician shortage numbers [2].",
+    "claim_b": "The projected physician shortage is an undeniable crisis, even with more conservative estimates [2].",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/doctor-shortage-explained-187130-physician-shortage-by-2037.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/doctor-shortage-explained-187130-physician-shortage-by-2037.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:43:54.138661+00:00",
+    "topic": "Likelihood of matching into competitive specialties after failing Step 1",
+    "claim_a": "Matching into highly competitive specialties like derm, plastics, or ortho after failing Step 1 or a class is virtually impossible [2].",
+    "claim_b": "A partner failed Step 1, took a 6-month leave of absence, and matched into an academic anesthesia program, which was considered an exception but demonstrated that miracles can happen [2].",
+    "source_a": "sources/reddit/r-medicalschool/anyone-failed-step1-and-taken-an-loa-but-matched-into-a-competitive-specialtyort.md",
+    "source_b": "sources/reddit/r-medicalschool/anyone-failed-step1-and-taken-an-loa-but-matched-into-a-competitive-specialtyort.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:44:01.701410+00:00",
+    "topic": "Sufficiency of Pankow materials for MCAT P/S section",
+    "claim_a": "Pankow materials are no longer enough for the MCAT P/S section.",
+    "claim_b": "It was doable to get a 131 in January using only Pankow materials for the MCAT P/S section.",
+    "source_a": "sources/reddit/r-mcat/erm-what-is-going-on-with-ps-now.md",
+    "source_b": "sources/reddit/r-mcat/erm-what-is-going-on-with-ps-now.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:44:09.886093+00:00",
+    "topic": "Physician shortage projections",
+    "claim_a": "Counterpoints suggest agencies like the AAMC might be incentivized to inflate physician shortage numbers [1].",
+    "claim_b": "Other organizations may have more conservative estimates for physician shortages [1].",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/doctor-shortage-explained-187130-physician-shortage-by-2037.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/doctor-shortage-explained-187130-physician-shortage-by-2037.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:44:28.432593+00:00",
+    "topic": "Matching into competitive specialties after failing Step 1",
+    "claim_a": "Failing Step 1 or a class makes it virtually impossible to match into highly competitive specialties like dermatology, plastics, or orthopedics [2].",
+    "claim_b": "One individual failed Step 1, took a 6-month leave of absence, and matched into an academic anesthesia program [2].",
+    "source_a": "sources/reddit/r-medicalschool/anyone-failed-step1-and-taken-an-loa-but-matched-into-a-competitive-specialtyort.md",
+    "source_b": "sources/reddit/r-medicalschool/anyone-failed-step1-and-taken-an-loa-but-matched-into-a-competitive-specialtyort.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:44:32.016667+00:00",
+    "topic": "Sufficiency of Pankow Anki for Psych/Soc section",
+    "claim_a": "Pankow Anki is not enough for the current Psych/Soc section [2].",
+    "claim_b": "Achieved a 131 in Psych/Soc in January using only Pankow Anki [2].",
+    "source_a": "sources/reddit/r-mcat/erm-what-is-going-on-with-ps-now.md",
+    "source_b": "sources/reddit/r-mcat/erm-what-is-going-on-with-ps-now.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T03:44:50.042646+00:00",
+    "topic": "Effectiveness of Pankow Anki for Psych/Soc section",
+    "claim_a": "Pankow Anki decks may not be sufficient for the Psych/Soc section due to AAMC changes [2].",
+    "claim_b": "A 131 in P/S was achieved in January using only Pankow Anki, suggesting it is still doable [2].",
+    "source_a": "sources/reddit/r-mcat/erm-what-is-going-on-with-ps-now.md",
+    "source_b": "sources/reddit/r-mcat/erm-what-is-going-on-with-ps-now.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T05:45:36.970522+00:00",
+    "topic": "Competitiveness of Ophthalmology based on Step 2 CK scores",
+    "claim_a": "Ophthalmology's average Step 2 CK score of 258 beats every other specialty [1].",
+    "claim_b": "Other top specialties could reach 258 or higher when new data from the 2026 Charting Outcomes applicant survey is released, as scores typically increase year after year [1].",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/did-ophthalmology-just-become-the-most-competitive-specialty.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/did-ophthalmology-just-become-the-most-competitive-specialty.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T05:47:14.698528+00:00",
+    "topic": "Competitiveness of Ophthalmology",
+    "claim_a": "Ophthalmology's average Step 2 CK score of 258 is presented as a reason for its competitiveness.",
+    "claim_b": "While ophthalmology has a high average Step 2 CK score, it lags behind other specialties in research productivity and match rate, suggesting it may not be the most competitive specialty.",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/did-ophthalmology-just-become-the-most-competitive-specialty.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/did-ophthalmology-just-become-the-most-competitive-specialty.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:49:49.429783+00:00",
+    "topic": "Acceptance of AP credits by top medical schools for hard science requirements",
+    "claim_a": "For almost all medical schools, if your undergrad recognizes AP credits as part of your transcript, then medical schools are cool with it. Only a few of the top 20 might not be okay with it.",
+    "claim_b": "For T20, your friend is absolutely correct. For hard science requirements, you should either take the course you received AP credit for or take an additional semester of an upper-level science class.",
+    "source_a": "sources/reddit/r-premed/how-do-ap-courses-work-for-med-school.md",
+    "source_b": "sources/reddit/r-premed/how-do-ap-courses-work-for-med-school.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:49:55.414991+00:00",
+    "topic": "Acceptance of AP Chemistry credit without retaking General Chemistry",
+    "claim_a": "It is recommended not to use AP credit for Chemistry prerequisites [2].",
+    "claim_b": "One individual reported successfully applying without taking additional chemistry classes beyond Organic Chemistry 1, 2, and Biochemistry, after checking school policies and emailing for clarification [4].",
+    "source_a": "sources/reddit/r-premed/premed-requirements-and-ap-credits.md",
+    "source_b": "sources/reddit/r-premed/do-i-need-to-retake-ap-classes-in-cc-or-a-four-year-college-to-get-credit-for-th.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:49:55.414991+00:00",
+    "topic": "Acceptance of AP/DC credits",
+    "claim_a": "Retaking prerequisite courses at one's own university is recommended over taking them at a community college [1].",
+    "claim_b": "Some universities will not take more than 12 credits from DC or AP classes [4].",
+    "source_a": "sources/reddit/r-premed/help-with-gen-chem-and-calc-1-pre-requisite.md",
+    "source_b": "sources/reddit/r-premed/do-i-need-to-retake-ap-classes-in-cc-or-a-four-year-college-to-get-credit-for-th.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:50:13.296792+00:00",
+    "topic": "Competitiveness of a 510 MCAT score",
+    "claim_a": "A student with a 510 MCAT and 3.87 GPA should look at MSAR to decide if they need to retake the MCAT, suggesting the 510 might not be competitive for their target schools.",
+    "claim_b": "A student with a 510 MCAT and 3.91 GPA did not need to retake the MCAT, and would have applied with the 510 given their GPA, commitments, and leadership positions.",
+    "source_a": "sources/reddit/r-mcat/the-r-word.md",
+    "source_b": "sources/reddit/r-mcat/lower-score-on-retake.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:50:13.296792+00:00",
+    "topic": "Necessity of retaking a 510 MCAT score",
+    "claim_a": "A student with a 510 MCAT and 3.87 GPA is considering retaking the MCAT because their score is below the median for some UC medical schools.",
+    "claim_b": "A student with a 510 MCAT and 3.91 GPA did not need to retake the MCAT, and would have applied with the 510 given their GPA, commitments, and leadership positions.",
+    "source_a": "sources/reddit/r-mcat/the-r-word.md",
+    "source_b": "sources/reddit/r-mcat/lower-score-on-retake.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:53:58.388865+00:00",
+    "topic": "Community college transcript processing time",
+    "claim_a": "Some community college transcripts have taken 22 days to be received [1].",
+    "claim_b": "One user's community college transcript was processed, sent, and received on the same day [1].",
+    "source_a": "sources/reddit/r-premed/shoutout-to-all-the-ambitious-high-schoolers-who-thought-that-getting-community.md",
+    "source_b": "sources/reddit/r-premed/shoutout-to-all-the-ambitious-high-schoolers-who-thought-that-getting-community.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:53:58.388865+00:00",
+    "topic": "Community college transcript processing time",
+    "claim_a": "Some community college transcripts have taken 22 days to be received [1].",
+    "claim_b": "AMCAS received one user's community college transcript the day after it was ordered [1].",
+    "source_a": "sources/reddit/r-premed/shoutout-to-all-the-ambitious-high-schoolers-who-thought-that-getting-community.md",
+    "source_b": "sources/reddit/r-premed/shoutout-to-all-the-ambitious-high-schoolers-who-thought-that-getting-community.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:53:58.388865+00:00",
+    "topic": "University transcript processing time",
+    "claim_a": "A state university's transcript was sent and received ASAP [1].",
+    "claim_b": "The state university's transcript was sent and received ASAP [1].",
+    "source_a": "sources/reddit/r-premed/shoutout-to-all-the-ambitious-high-schoolers-who-thought-that-getting-community.md",
+    "source_b": "sources/reddit/r-premed/shoutout-to-all-the-ambitious-high-schoolers-who-thought-that-getting-community.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:06.374692+00:00",
+    "topic": "Acceptance of AP credit for biology",
+    "claim_a": "AP credit for two semesters of biology with one semester of lab is held [1].",
+    "claim_b": "As a general rule, AP units are not accepted [1].",
+    "source_a": "sources/reddit/r-premed/ap-credit-advice.md",
+    "source_b": "sources/reddit/r-premed/ap-credit-advice.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:06.374692+00:00",
+    "topic": "Acceptance of AP credit for chemistry",
+    "claim_a": "AP credit for two semesters of chemistry with one semester of lab is held [1].",
+    "claim_b": "As a general rule, AP units are not accepted [1].",
+    "source_a": "sources/reddit/r-premed/ap-credit-advice.md",
+    "source_b": "sources/reddit/r-premed/ap-credit-advice.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:06.374692+00:00",
+    "topic": "Acceptance of AP credit for physics",
+    "claim_a": "AP credit for three semesters of physics with one semester of lab is held [1].",
+    "claim_b": "As a general rule, AP units are not accepted [1].",
+    "source_a": "sources/reddit/r-premed/ap-credit-advice.md",
+    "source_b": "sources/reddit/r-premed/ap-credit-advice.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:06.374692+00:00",
+    "topic": "Acceptance of AP credit for psychology",
+    "claim_a": "AP credit for one semester of general psychology is held [1].",
+    "claim_b": "As a general rule, AP units are not accepted [1].",
+    "source_a": "sources/reddit/r-premed/ap-credit-advice.md",
+    "source_b": "sources/reddit/r-premed/ap-credit-advice.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:06.374692+00:00",
+    "topic": "Acceptance of AP credit for calculus",
+    "claim_a": "AP credit for two semesters of calculus is held [1].",
+    "claim_b": "As a general rule, AP units are not accepted [1].",
+    "source_a": "sources/reddit/r-premed/ap-credit-advice.md",
+    "source_b": "sources/reddit/r-premed/ap-credit-advice.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:06.374692+00:00",
+    "topic": "Acceptance of AP credit for English",
+    "claim_a": "AP credit for one semester of English is held [1].",
+    "claim_b": "As a general rule, AP units are not accepted [1].",
+    "source_a": "sources/reddit/r-premed/ap-credit-advice.md",
+    "source_b": "sources/reddit/r-premed/ap-credit-advice.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:11.907087+00:00",
+    "topic": "MD school admissions chances based on GPA and MCAT",
+    "claim_a": "An applicant with a 3.2 GPA and 520 MCAT has a great chance at some top 20 MD schools and should not apply to DO schools.",
+    "claim_b": "An applicant with a 496 MCAT and 3.87 undergraduate GPA has no chance at any MD schools but can apply to most DO schools.",
+    "source_a": "sources/reddit/r-premed/32-cgpa-520-mcat-extremely-poor-start-academically-wamc.md",
+    "source_b": "sources/reddit/r-premed/does-anyone-know-of-medical-schools-that-dont-have-a-minimum-mcat-requirement.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:11.907087+00:00",
+    "topic": "MD school admissions chances based on GPA and MCAT",
+    "claim_a": "An applicant with a 3.2 GPA and 520 MCAT has a great chance at getting into most MD programs and should shoot for the stars.",
+    "claim_b": "An applicant with a 496 MCAT and 3.87 undergraduate GPA has no chance at any MD schools.",
+    "source_a": "sources/reddit/r-premed/32-cgpa-520-mcat-extremely-poor-start-academically-wamc.md",
+    "source_b": "sources/reddit/r-premed/does-anyone-know-of-medical-schools-that-dont-have-a-minimum-mcat-requirement.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:49.973671+00:00",
+    "topic": "MCAT/GPA expectations",
+    "claim_a": "A GPA of 3.95+ and an MCAT score of 520+ are the norm expectation for medical school applicants.",
+    "claim_b": "3.95 520 is not the norm expectation, but yes it has gotten harder than back in the day.",
+    "source_a": "sources/reddit/r-premed/people-have-the-wrong-feeling-about-gap-years.md",
+    "source_b": "sources/reddit/r-premed/people-have-the-wrong-feeling-about-gap-years.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:54:55.262091+00:00",
+    "topic": "CARS preparation resources",
+    "claim_a": "Some say the official AAMC cars prep is the only way for CARS.",
+    "claim_b": "Some say that outside resources are fine for CARS.",
+    "source_a": "sources/reddit/r-mcat/any-mcat-prep-tips-6-month-timeline.md",
+    "source_b": "sources/reddit/r-mcat/any-mcat-prep-tips-6-month-timeline.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:57:15.903191+00:00",
+    "topic": "MCAT Requirement",
+    "claim_a": "No medical schools are currently not requiring the MCAT.",
+    "claim_b": "There is one school in Canada that doesn\u2019t look at MCAT and that\u2019s Ottawa Med.",
+    "source_a": "sources/reddit/r-mcat/medical-schools-not-requiring-mcat.md",
+    "source_b": "sources/reddit/r-mcat/medical-schools-not-requiring-mcat.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:58:49.730698+00:00",
+    "topic": "AP credits for Chemistry prerequisites",
+    "claim_a": "It is recommended not to use AP credits for Chemistry prerequisites [2].",
+    "claim_b": "Some medical schools do not consider AP credits and require actual college classes for prerequisites [1].",
+    "source_a": "sources/reddit/r-premed/premed-requirements-and-ap-credits.md",
+    "source_b": "sources/reddit/r-premed/help-with-gen-chem-and-calc-1-pre-requisite.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:58:49.730698+00:00",
+    "topic": "Location of prerequisite courses",
+    "claim_a": "Taking prerequisites during the summer at a community college may be viewed negatively by medical schools [1].",
+    "claim_b": "Retaking AP-waived prerequisite courses at one's university is recommended to maximize the medical school list [1].",
+    "source_a": "sources/reddit/r-premed/help-with-gen-chem-and-calc-1-pre-requisite.md",
+    "source_b": "sources/reddit/r-premed/help-with-gen-chem-and-calc-1-pre-requisite.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:59:46.047406+00:00",
+    "topic": "Timing of personal statement writing relative to MCAT",
+    "claim_a": "It is recommended to start writing the personal statement as soon as possible, even while studying for the MCAT.",
+    "claim_b": "The AMCAS primary application, including the personal statement, does not necessarily take a long time to prepare and can be written shortly after taking the MCAT.",
+    "source_a": "sources/reddit/r-premed/when-do-i-start-writing-my-personal-statement-if-im-currently-studying-for-the-m.md",
+    "source_b": "sources/reddit/r-premed/when-to-start-working-on-personal-statements-and-secondary-essays-if-i-havent-ev.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T07:59:46.047406+00:00",
+    "topic": "Timing of personal statement writing relative to MCAT",
+    "claim_a": "It is recommended to start writing the personal statement as soon as possible, even while studying for the MCAT.",
+    "claim_b": "Some advice suggests starting personal statements and secondary essays immediately, even before taking the MCAT.",
+    "source_a": "sources/reddit/r-premed/when-do-i-start-writing-my-personal-statement-if-im-currently-studying-for-the-m.md",
+    "source_b": "sources/reddit/r-premed/when-to-start-working-on-personal-statements-and-secondary-essays-if-i-havent-ev.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:00:02.805520+00:00",
+    "topic": "Admissions chances with specific stats",
+    "claim_a": "A 3.2 cGPA and 520 MCAT score may jeopardize chances at DO schools [1]",
+    "claim_b": "A 3.2 cGPA and 520 MCAT score give a great chance at some top 20 MD programs [1]",
+    "source_a": "sources/reddit/r-premed/32-cgpa-520-mcat-extremely-poor-start-academically-wamc.md",
+    "source_b": "sources/reddit/r-premed/32-cgpa-520-mcat-extremely-poor-start-academically-wamc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:00:02.805520+00:00",
+    "topic": "Admissions chances with specific stats",
+    "claim_a": "A 3.2 cGPA and 520 MCAT score may jeopardize chances at DO schools [1]",
+    "claim_b": "A 3.2 cGPA and 520 MCAT score give a strong chance at most MD programs [1]",
+    "source_a": "sources/reddit/r-premed/32-cgpa-520-mcat-extremely-poor-start-academically-wamc.md",
+    "source_b": "sources/reddit/r-premed/32-cgpa-520-mcat-extremely-poor-start-academically-wamc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:01:41.147475+00:00",
+    "topic": "AP credit for physics",
+    "claim_a": "AP credit can cover three semesters of physics with one semester of lab [1].",
+    "claim_b": "AP credit can cover three semesters of physics with one semester of lab [1].",
+    "source_a": "sources/reddit/r-premed/ap-credit-advice.md",
+    "source_b": "sources/reddit/r-premed/ap-credit-advice.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:01:45.550881+00:00",
+    "topic": "Timing of personal statement preparation relative to MCAT",
+    "claim_a": "It is recommended to start writing the personal statement as soon as possible, even while studying for the MCAT.",
+    "claim_b": "The AMCAS primary, which includes your personal statement and your activities, doesn\u2019t take too long to prepare. I took my MCAT in late May and wrote my AMCAS and PS in the couple days after that (in early June), and I survived.",
+    "source_a": "sources/reddit/r-premed/when-do-i-start-writing-my-personal-statement-if-im-currently-studying-for-the-m.md",
+    "source_b": "sources/reddit/r-premed/when-to-start-working-on-personal-statements-and-secondary-essays-if-i-havent-ev.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:03:06.870805+00:00",
+    "topic": "Impact of prior substance abuse violations on residency eligibility",
+    "claim_a": "A medical school counselor stated that a prior substance abuse violation would likely bar an applicant from residency in Colorado.",
+    "claim_b": "Multiple admissions people at multiple schools said a record of alcohol and other substance-related violations was a non-issue for them.",
+    "source_a": "sources/reddit/r-premed/state-laws-regarding-prior-substance-abuse.md",
+    "source_b": "sources/reddit/r-premed/state-laws-regarding-prior-substance-abuse.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:03:06.870805+00:00",
+    "topic": "Impact of prior substance abuse violations on residency eligibility",
+    "claim_a": "A medical school counselor stated that a prior substance abuse violation would likely bar an applicant from residency in Colorado.",
+    "claim_b": "A bar to residency is 'not likely' for substance abuse violations, except perhaps within Colorado, which should be viewed with skepticism.",
+    "source_a": "sources/reddit/r-premed/state-laws-regarding-prior-substance-abuse.md",
+    "source_b": "sources/reddit/r-premed/state-laws-regarding-prior-substance-abuse.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:04:52.462564+00:00",
+    "topic": "Effectiveness of long-term vs. short-term MCAT study strategies",
+    "claim_a": "Spacing out MCAT study over a long period may lead to forgetting previously learned material.",
+    "claim_b": "Anki works best the longer the duration. An anki review of 500 cards will be more beneficial over 1 year than it will over 3 months.",
+    "source_a": "sources/reddit/r-mcat/please-judge-this-year-long-mcat-study-strategy-that-i-have-planned-for-a-2019-t.md",
+    "source_b": "sources/reddit/r-mcat/please-judge-this-year-long-mcat-study-strategy-that-i-have-planned-for-a-2019-t.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:05:10.724206+00:00",
+    "topic": "MCAT study tools",
+    "claim_a": "Anki was not very helpful for the user's MCAT study strategy.",
+    "claim_b": "Content review involved using Jack Sparrow's ANKI deck, with over 6000 cards, memorizing about 70% of them.",
+    "source_a": "sources/reddit/r-mcat/mcat-guide-for-people-who-hate-anki-from-a-521-scorer.md",
+    "source_b": "sources/reddit/r-mcat/how-to-increase-your-mcat-score-by-10-points-in-2-weeks.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:05:48.281924+00:00",
+    "topic": "Likelihood of residency bar in Colorado due to past substance abuse",
+    "claim_a": "A history of drinking as a minor at age 20 would likely bar an applicant from getting into a Residency in Colorado.",
+    "claim_b": "A bar to residency due to substance abuse violations is not likely, except maybe within Colorado, which sounds severe and should be viewed with skepticism.",
+    "source_a": "sources/reddit/r-premed/state-laws-regarding-prior-substance-abuse.md",
+    "source_b": "sources/reddit/r-premed/state-laws-regarding-prior-substance-abuse.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:05:57.962077+00:00",
+    "topic": "MCAT retake planning",
+    "claim_a": "A valid strategy is to test on 4/1/24 and then again on 4/20/24 for a second try, to allow for more study time and early application.",
+    "claim_b": "It is not a good idea to plan a retake before taking the first MCAT exam.",
+    "source_a": "sources/reddit/r-premed/picking-mcat-date-strategies-valid-strategy-to-test-on-4124-since-apps-open-earl.md",
+    "source_b": "sources/reddit/r-premed/picking-mcat-date-strategies-valid-strategy-to-test-on-4124-since-apps-open-earl.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:05:57.962077+00:00",
+    "topic": "MCAT retake timing relative to score release",
+    "claim_a": "A valid strategy is to test on 4/1/24 and then again on 4/20/24 for a second try, to allow for more study time and early application.",
+    "claim_b": "You won't get your 4/1/24 score back until after the second test date (4/20/24). There is absolutely no scenario where it would ever be a good idea to retake before you get your score.",
+    "source_a": "sources/reddit/r-premed/picking-mcat-date-strategies-valid-strategy-to-test-on-4124-since-apps-open-earl.md",
+    "source_b": "sources/reddit/r-premed/picking-mcat-date-strategies-valid-strategy-to-test-on-4124-since-apps-open-earl.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T08:06:00.741801+00:00",
+    "topic": "MCAT consistency over time",
+    "claim_a": "The MCAT has been consistent for many years [1].",
+    "claim_b": "The MCAT is a different test than it was in the 90s and 'consistent' is not the word to describe it [1].",
+    "source_a": "sources/reddit/r-premed/my-moms-old-mcat-study-materials-from-1993-amazing-how-consistent-this-test-has.md",
+    "source_b": "sources/reddit/r-premed/my-moms-old-mcat-study-materials-from-1993-amazing-how-consistent-this-test-has.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:06:57.038159+00:00",
+    "topic": "Correlation between UWorld percentages and AAMC scores",
+    "claim_a": "UWorld percentages are not a good indicator of AAMC FL and real scores.",
+    "claim_b": "UWorld percentages were roughly the same as FL scores for one user across two exam attempts.",
+    "source_a": "sources/reddit/r-mcat/uworld-by-section-vs-aamc-fl-real-score.md",
+    "source_b": "sources/reddit/r-mcat/uworld-by-section-vs-aamc-fl-real-score.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:10:30.584716+00:00",
+    "topic": "Effectiveness of Anking for Chem/Phys MCAT preparation",
+    "claim_a": "Anking is suggested for a quick base in Chem/Phys [2].",
+    "claim_b": "Anking is not good and has too many content gaps for Chem/Phys preparation [2].",
+    "source_a": "sources/reddit/r-mcat/anking-vs-jacksparrow-for-chemphys.md",
+    "source_b": "sources/reddit/r-mcat/anking-vs-jacksparrow-for-chemphys.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:10:42.543579+00:00",
+    "topic": "Physician Contact for CNAs",
+    "claim_a": "CNA certification may facilitate building rapport with physicians and staff, potentially leading to Letters of Recommendation (LORs) or connections.",
+    "claim_b": "As a CNA, physician contact may be limited, even when working nights.",
+    "source_a": "sources/reddit/r-premed/emt-vs-cna-certification-for-paid-clinical-hours.md",
+    "source_b": "sources/reddit/r-premed/clinical-hours-cna-vs-other-ones.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:10:42.543579+00:00",
+    "topic": "Physician Contact and LORs",
+    "claim_a": "CNA certification may facilitate building rapport with physicians and staff, potentially leading to Letters of Recommendation (LORs) or connections.",
+    "claim_b": "MA/scribe roles may offer closer physician contact, which could lead to a letter of recommendation.",
+    "source_a": "sources/reddit/r-premed/emt-vs-cna-certification-for-paid-clinical-hours.md",
+    "source_b": "sources/reddit/r-premed/clinical-hours-cna-vs-other-ones.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:11:53.507713+00:00",
+    "topic": "Scope of hospital employment for CNA vs. EMT certifications",
+    "claim_a": "A CNA certification can allow for employment in virtually any department within a hospital [1].",
+    "claim_b": "An EMT certification can lead to hospital jobs primarily in the Emergency Department (ED) or in Interfacility Transport (IFT)/911 services [1].",
+    "source_a": "sources/reddit/r-premed/emt-vs-cna-certification-for-paid-clinical-hours.md",
+    "source_b": "sources/reddit/r-premed/emt-vs-cna-certification-for-paid-clinical-hours.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:11:53.507713+00:00",
+    "topic": "Job market accessibility for CNA vs. MA certifications",
+    "claim_a": "Some sources suggest that CNA certification is easier to obtain and leads to more job opportunities compared to Medical Assistant (MA) certification [5].",
+    "claim_b": "In some states, individuals can obtain the same jobs regardless of having a CNA or MA certification [5].",
+    "source_a": "sources/reddit/r-premed/cna-vs-ma.md",
+    "source_b": "sources/reddit/r-premed/cna-vs-ma.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:12:20.336904+00:00",
+    "topic": "Definition of Prejudice",
+    "claim_a": "Prejudice is defined as attitudes that prejudge a group, usually negative and not based on facts. (cognition)",
+    "claim_b": "Prejudice is the emotional reactivity/whatever that makes someone feel negativity.",
+    "source_a": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "source_b": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:12:20.336904+00:00",
+    "topic": "Definition of Stereotype",
+    "claim_a": "Stereotype is cognitive.",
+    "claim_b": "Stereotype is thoughts.",
+    "source_a": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "source_b": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:12:20.336904+00:00",
+    "topic": "Definition of Prejudice",
+    "claim_a": "Prejudice is emotion like how you feel about something.",
+    "claim_b": "Prejudice is affect.",
+    "source_a": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "source_b": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:12:20.336904+00:00",
+    "topic": "Definition of Stereotype",
+    "claim_a": "Stereotype is cognition like your opinion on smth.",
+    "claim_b": "Stereotyping is the intellectual component.",
+    "source_a": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "source_b": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:13:11.035206+00:00",
+    "topic": "Relative importance of MCAT vs. GPA",
+    "claim_a": "An outstanding MCAT score should offset even the worst of GPAs [1].",
+    "claim_b": "Both MCAT and GPA should be considered; one is one massive test, the other is success in the entire educational experience [1].",
+    "source_a": "sources/reddit/r-premed/gpa-should-only-be-considered-for-low-mcat-scores.md",
+    "source_b": "sources/reddit/r-premed/gpa-should-only-be-considered-for-low-mcat-scores.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:13:11.035206+00:00",
+    "topic": "Relative importance of MCAT vs. GPA",
+    "claim_a": "An outstanding MCAT score should offset even the worst of GPAs [1].",
+    "claim_b": "Low GPA and high MCAT applicants have had better chances than high GPA and low MCAT applicants [1].",
+    "source_a": "sources/reddit/r-premed/gpa-should-only-be-considered-for-low-mcat-scores.md",
+    "source_b": "sources/reddit/r-premed/gpa-should-only-be-considered-for-low-mcat-scores.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:13:11.035206+00:00",
+    "topic": "Relative difficulty of MCAT vs. GPA",
+    "claim_a": "It is much harder to do well on a standardized test (MCAT) than maintaining a 3.8+ GPA [1].",
+    "claim_b": "Both MCAT and GPA should be considered; one is one massive test, the other is success in the entire educational experience [1].",
+    "source_a": "sources/reddit/r-premed/gpa-should-only-be-considered-for-low-mcat-scores.md",
+    "source_b": "sources/reddit/r-premed/gpa-should-only-be-considered-for-low-mcat-scores.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:13:25.156696+00:00",
+    "topic": "Fairness and accessibility of MCAT preparation resources",
+    "claim_a": "The MCAT is not taken on an even playing field due to unequal access to expensive prep courses, making it unfair for ADCOMs to judge applications initially on MCAT scores.",
+    "claim_b": "The MCAT is the most meritocratic component of an application, as all necessary information is not behind a paywall.",
+    "source_a": "sources/reddit/r-premed/understand-the-point-of-the-mcat-but-it-actually-doesnt-make-sense-when-you-thin.md",
+    "source_b": "sources/reddit/r-premed/understand-the-point-of-the-mcat-but-it-actually-doesnt-make-sense-when-you-thin.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:13:46.233748+00:00",
+    "topic": "Job availability for MAs vs CNAs",
+    "claim_a": "It is difficult to find a job as an MA [1].",
+    "claim_b": "In at least one state, the same jobs are available regardless of whether one has a CNA or MA certification [1].",
+    "source_a": "sources/reddit/r-premed/cna-vs-ma.md",
+    "source_b": "sources/reddit/r-premed/cna-vs-ma.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:13:46.233748+00:00",
+    "topic": "Overtime opportunities for CNAs vs MAs",
+    "claim_a": "CNA roles offer more OT opportunities [1].",
+    "claim_b": "No specific mention of OT opportunities for MAs or comparison to CNAs in other comments [1].",
+    "source_a": "sources/reddit/r-premed/cna-vs-ma.md",
+    "source_b": "sources/reddit/r-premed/cna-vs-ma.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:17:52.636013+00:00",
+    "topic": "Pre-studying before medical school",
+    "claim_a": "Do not waste your time pre-studying, go have fun instead [1].",
+    "claim_b": "I do feel a few hours of light studying beforehand would help me feel more mentally prepared once classes start [1].",
+    "source_a": "sources/reddit/r-premed/advice-for-an-incoming-med-student.md",
+    "source_b": "sources/reddit/r-premed/advice-for-an-incoming-med-student.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:18:40.095360+00:00",
+    "topic": "Benefit of pre-studying medical school material",
+    "claim_a": "Pre-studying medical school material can be beneficial in reducing stress and allowing time for other activities during preclinical years.",
+    "claim_b": "Pre-studying medical school material is a waste of time and delays the process of adjusting to the pace and developing new study strategies.",
+    "source_a": "sources/reddit/r-premed/unpopular-opinion-studying-before-med-school.md",
+    "source_b": "sources/reddit/r-premed/unpopular-opinion-studying-before-med-school.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:19:35.552555+00:00",
+    "topic": "Feasibility of self-studying Organic Chemistry for the MCAT without prior coursework",
+    "claim_a": "Self-studying Organic Chemistry for the MCAT without prior coursework is not plausible.",
+    "claim_b": "Self-studying Organic Chemistry for the MCAT is doable.",
+    "source_a": "sources/reddit/r-premed/self-studying-orgo-for-the-mcat.md",
+    "source_b": "sources/reddit/r-premed/self-studying-orgo-for-the-mcat.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:22:12.945567+00:00",
+    "topic": "Difficulty of taking Orgo 2 and Biochemistry concurrently",
+    "claim_a": "Taking organic chemistry 2 and biochemistry simultaneously while studying for the MCAT is considered a normal schedule [1].",
+    "claim_b": "Taking organic chemistry 2 and biochemistry simultaneously is described as 'lowkey crazy' [2].",
+    "source_a": "sources/reddit/r-premed/id-like-to-apply-in-next-years-cycle-i-still-have-two-take-two-prereqs-and-the-m.md",
+    "source_b": "sources/reddit/r-premed/advice-on-timeline-as-a-non-traditional.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:22:12.945567+00:00",
+    "topic": "Difficulty of taking Orgo 2 and Biochemistry concurrently with MCAT studying",
+    "claim_a": "Taking organic chemistry 2 and biochemistry simultaneously while studying for the MCAT is considered a normal schedule [1].",
+    "claim_b": "It would be difficult to manage taking organic chemistry 2 and biochemistry simultaneously with MCAT studying [1].",
+    "source_a": "sources/reddit/r-premed/id-like-to-apply-in-next-years-cycle-i-still-have-two-take-two-prereqs-and-the-m.md",
+    "source_b": "sources/reddit/r-premed/id-like-to-apply-in-next-years-cycle-i-still-have-two-take-two-prereqs-and-the-m.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:23:21.594073+00:00",
+    "topic": "Optimal timing for MCAT CARS practice for freshmen",
+    "claim_a": "It is not optimal for a freshman to start practicing for the CARS section of the MCAT by going through Jack Westin passages daily.",
+    "claim_b": "Practicing one CARS passage a day as a freshman can be beneficial and will not take up significant time.",
+    "source_a": "sources/reddit/r-mcat/practicing-as-a-freshman-in-college.md",
+    "source_b": "sources/reddit/r-mcat/practicing-as-a-freshman-in-college.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:23:21.594073+00:00",
+    "topic": "Benefit of early MCAT CARS practice vs. general reading for freshmen",
+    "claim_a": "It would be more beneficial for a freshman to read as much as possible (fiction, nonfiction, scientific papers) rather than practicing MCAT CARS.",
+    "claim_b": "Practicing one CARS passage a day as a freshman can be beneficial and will not take up significant time.",
+    "source_a": "sources/reddit/r-mcat/practicing-as-a-freshman-in-college.md",
+    "source_b": "sources/reddit/r-mcat/practicing-as-a-freshman-in-college.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:26:12.627647+00:00",
+    "topic": "Definition of Prejudice",
+    "claim_a": "Prejudice is defined as attitudes that prejudge a group, usually negative and not based on facts. (cognition)",
+    "claim_b": "Prejudice is the emotional reactivity/whatever that makes someone feel negativity, and stereotype is more of the common archetype that is cast upon a particular group (ie its collective, whereas prejudice is more personal)",
+    "source_a": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "source_b": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:26:12.627647+00:00",
+    "topic": "Relationship between Prejudice and Stereotype",
+    "claim_a": "Prejudice is emotion like how you feel about something. Stereotype is cognition like your opinion on smth.",
+    "claim_b": "Stereotyping is the intellectual component, prejudice is the emotional component, discrimination is the behavioral component.",
+    "source_a": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "source_b": "sources/reddit/r-mcat/prejudice-vs-stereotype-86-page-doc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:26:32.193521+00:00",
+    "topic": "Predicting MCAT scores based on study materials",
+    "claim_a": "Completing Captain Hook deck (excluding AAMC spoilers) and Pankow may help push science scores over 129 [1].",
+    "claim_b": "It is not possible to expect a certain MCAT score based solely on study materials completed [1].",
+    "source_a": "sources/reddit/r-mcat/hard-question-what-score-shd-i-get-on-the-unscored-fl-when-i-finish-all-of-capta.md",
+    "source_b": "sources/reddit/r-mcat/hard-question-what-score-shd-i-get-on-the-unscored-fl-when-i-finish-all-of-capta.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:29:20.996859+00:00",
+    "topic": "Scope of practice/setting for EMT roles",
+    "claim_a": "As an EMT, it is difficult to get a job anywhere other than an ED in the hospital setting, or in IFT/911 roles.",
+    "claim_b": "EMT roles may offer more autonomy, but it's a little detached from more typical physician settings like clinic or hospital.",
+    "source_a": "sources/reddit/r-premed/emt-vs-cna-certification-for-paid-clinical-hours.md",
+    "source_b": "sources/reddit/r-premed/clinical-hours-cna-vs-other-ones.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:29:20.996859+00:00",
+    "topic": "Nature of patient cases and interactions in CNA vs EMT roles",
+    "claim_a": "CNA roles can offer opportunities to explore different hospital departments, manage a significant patient load, and develop skills in task management and charting.",
+    "claim_b": "As an EMT you get more acute cases, and you get to meet and know almost everyone in every ED like they\u2019re a friend.",
+    "source_a": "sources/reddit/r-premed/cna-vs-emt.md",
+    "source_b": "sources/reddit/r-premed/cna-vs-emt.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:29:20.996859+00:00",
+    "topic": "Job availability for MA vs CNA",
+    "claim_a": "It can be difficult to find a job as a Medical Assistant (MA) in some areas, and CNAs may have more opportunities for overtime.",
+    "claim_b": "CNA jobs are often easier to obtain than MA jobs.",
+    "source_a": "sources/reddit/r-premed/cna-vs-ma.md",
+    "source_b": "sources/reddit/r-premed/cna-vs-ma.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:29:20.996859+00:00",
+    "topic": "Scope of practice for CNA vs MA",
+    "claim_a": "CNA roles can offer opportunities to explore different hospital departments, manage a significant patient load, and develop skills in task management and charting.",
+    "claim_b": "CNAs focus more on bedside care and hands-on work, while MAs have a wider scope of practice including scheduling, assisting in minor surgery, and conducting lab tests.",
+    "source_a": "sources/reddit/r-premed/cna-vs-emt.md",
+    "source_b": "sources/reddit/r-premed/cna-vs-registered-medical-assistant-training.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:29:20.996859+00:00",
+    "topic": "Scheduling flexibility for CNA vs MA",
+    "claim_a": "MA roles are often 9-5 jobs, which can be suitable for a full-time gap year, while CNA schedules may be more flexible for working during the school year.",
+    "claim_b": "CNA roles can offer opportunities to explore different hospital departments, manage a significant patient load, and develop skills in task management and charting.",
+    "source_a": "sources/reddit/r-premed/cna-vs-registered-medical-assistant-training.md",
+    "source_b": "sources/reddit/r-premed/cna-vs-emt.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:30:03.895512+00:00",
+    "topic": "Correlation between UWorld percentages and MCAT scores",
+    "claim_a": "UWorld section percentages are not a good indicator of actual performance on AAMC FLs or the real exam.",
+    "claim_b": "A user with ~70% UWorld scores achieved a 515 MCAT score.",
+    "source_a": "sources/reddit/r-mcat/uworld-by-section-vs-aamc-fl-real-score.md",
+    "source_b": "sources/reddit/r-mcat/uworld-by-section-vs-aamc-fl-real-score.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:30:03.895512+00:00",
+    "topic": "Correlation between UWorld percentages and MCAT scores",
+    "claim_a": "UWorld section percentages are not a good indicator of actual performance on AAMC FLs or the real exam.",
+    "claim_b": "A user with 92% UWorld C/P & P/S scores achieved 514/524/523 on FLEs.",
+    "source_a": "sources/reddit/r-mcat/uworld-by-section-vs-aamc-fl-real-score.md",
+    "source_b": "sources/reddit/r-mcat/uworld-by-section-vs-aamc-fl-real-score.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T10:30:03.895512+00:00",
+    "topic": "Correlation between UWorld percentages and MCAT scores",
+    "claim_a": "UWorld section percentages are not a good indicator of actual performance on AAMC FLs or the real exam.",
+    "claim_b": "A user with 97% UWorld behavioral science, 94% biochem, 96% biology, 98% genchem, 96% orgo, and 95% physics scores achieved 527-528 on FLs and 528 on the real exam.",
+    "source_a": "sources/reddit/r-mcat/uworld-by-section-vs-aamc-fl-real-score.md",
+    "source_b": "sources/reddit/r-mcat/uworld-by-section-vs-aamc-fl-real-score.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T12:34:03.797930+00:00",
+    "topic": "Relative importance of GPA vs. Clinical Hours for an applicant with a low GPA and high MCAT",
+    "claim_a": "Clinical hours are a more significant weakness than GPA for an applicant with a 3.3 GPA and 527 MCAT.",
+    "claim_b": "GPA is fine with a 527 MCAT.",
+    "source_a": "sources/reddit/r-premed/need-advice-trash-gpa-527-mcat.md",
+    "source_b": "sources/reddit/r-premed/need-advice-trash-gpa-527-mcat.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:38:31.891298+00:00",
+    "topic": "Impact of MCAT vs. GPA and early semester performance on application strength",
+    "claim_a": "An advisor stated that the MCAT score should not be relied upon heavily and that the first semester GPA will impact future choices, even if minimally.",
+    "claim_b": "Multiple users stated that the advisor sounds like an idiot and that the MCAT score can help offset a lower GPA, and a single bad semester can be offset by good performance elsewhere.",
+    "source_a": "sources/reddit/r-premed/mcat-vs-gpa-can-one-offset-the-other.md",
+    "source_b": "sources/reddit/r-premed/mcat-vs-gpa-can-one-offset-the-other.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:39:10.483972+00:00",
+    "topic": "Relative importance of MCAT vs. GPA",
+    "claim_a": "The MCAT and GPA are practically equally rated.",
+    "claim_b": "The MCAT can help offset a lower cGPA.",
+    "source_a": "sources/reddit/r-premed/mcat-vs-gpa-can-one-offset-the-other.md",
+    "source_b": "sources/reddit/r-premed/mcat-vs-gpa-can-one-offset-the-other.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:39:10.483972+00:00",
+    "topic": "Impact of a single low GPA semester",
+    "claim_a": "A first semester GPA of 2.9 will impact future choices, even if minimally.",
+    "claim_b": "A single bad semester can be offset by a good GPA elsewhere, and a user with a 2.9 first semester and subsequent 4.0s is considered to have amazing stats.",
+    "source_a": "sources/reddit/r-premed/mcat-vs-gpa-can-one-offset-the-other.md",
+    "source_b": "sources/reddit/r-premed/mcat-vs-gpa-can-one-offset-the-other.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:39:37.752153+00:00",
+    "topic": "Difficulty of AAMC MCAT practice materials",
+    "claim_a": "AAMC Section Banks are 'soul-crushingly hard' [1]",
+    "claim_b": "AAMC Question Packs are 'worryingly easy' [1]",
+    "source_a": "sources/reddit/r-mcat/testing-629-advice-for-the-last-month.md",
+    "source_b": "sources/reddit/r-mcat/testing-629-advice-for-the-last-month.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:39:37.752153+00:00",
+    "topic": "Relative importance of AAMC Section Banks vs. Question Packs",
+    "claim_a": "Kaplan teachers stated that Question Packs are 'pretty representative' [1]",
+    "claim_b": "Kaplan teachers advised prioritizing the AAMC Section Bank as it is 'brand new' [1]",
+    "source_a": "sources/reddit/r-mcat/testing-629-advice-for-the-last-month.md",
+    "source_b": "sources/reddit/r-mcat/testing-629-advice-for-the-last-month.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:42:50.978721+00:00",
+    "topic": "Recommended clinical experience hours",
+    "claim_a": "Aim for 1000+ hours in a clinical setting to show commitment.",
+    "claim_b": "You do not need 1000+ hours in anything.",
+    "source_a": "sources/reddit/r-mcat/advice-on-relevant-experience.md",
+    "source_b": "sources/reddit/r-mcat/advice-on-relevant-experience.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:44:00.717534+00:00",
+    "topic": "AAMC Section Bank difficulty/priority",
+    "claim_a": "AAMC Section Banks are 'soul-crushingly hard' [2].",
+    "claim_b": "The AAMC Section Bank is brand new, so I would prioritize that over any other AAMC resource [2].",
+    "source_a": "sources/reddit/r-mcat/testing-629-advice-for-the-last-month.md",
+    "source_b": "sources/reddit/r-mcat/testing-629-advice-for-the-last-month.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:44:00.717534+00:00",
+    "topic": "AAMC Question Pack representativeness",
+    "claim_a": "AAMC Question Packs are 'worryingly easy' [2].",
+    "claim_b": "The Question Packs are pretty representative [2].",
+    "source_a": "sources/reddit/r-mcat/testing-629-advice-for-the-last-month.md",
+    "source_b": "sources/reddit/r-mcat/testing-629-advice-for-the-last-month.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T14:45:11.477440+00:00",
+    "topic": "Recommended clinical experience hours",
+    "claim_a": "Aim for 1000+ hours in a clinical setting to show commitment [1].",
+    "claim_b": "You do not need 1000+ hours in anything. What matters most is that you can speak on the experiences and be passionate about them [1].",
+    "source_a": "sources/reddit/r-mcat/advice-on-relevant-experience.md",
+    "source_b": "sources/reddit/r-mcat/advice-on-relevant-experience.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T22:58:29.940515+00:00",
+    "topic": "Recommended block size for UWorld practice questions",
+    "claim_a": "It is recommended to do blocks of 10 questions in untimed, tutor, and random mode [2].",
+    "claim_b": "A strategy for using UWorld involves selecting 30 to 59 questions in a section for practice, focusing on pacing, and not using the inbuilt timer [3].",
+    "source_a": "sources/youtube/_channels/mehlmanmedical/what-is-fastest-most-efficient-way-to-go-thru-uworld.md",
+    "source_b": "sources/youtube/_channels/medlife-mastery/how-to-use-uworld-for-mcat-prep-517-scorer-strategy.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T22:58:29.940515+00:00",
+    "topic": "Recommended daily quantity of UWorld questions",
+    "claim_a": "A minimum of 40 questions per day is recommended for UWorld review, with 80 questions per day considered effective and sufficient [2].",
+    "claim_b": "It is important to not get caught up in quantity or how many questions you do per day, but rather focus on the quality [3].",
+    "source_a": "sources/youtube/_channels/mehlmanmedical/what-is-fastest-most-efficient-way-to-go-thru-uworld.md",
+    "source_b": "sources/youtube/_channels/medlife-mastery/how-to-use-uworld-for-mcat-prep-517-scorer-strategy.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-21T22:59:15.585637+00:00",
+    "topic": "U.S. News Best Medical Schools (Research) rankings participation for D.C. medical schools",
+    "claim_a": "Only one Washington, D.C. medical school participated in the 2024\u20132025 U.S. News Best Medical Schools (Research) rankings.",
+    "claim_b": "All three Washington, D.C. medical schools appeared in the 2023\u20132024 U.S. News Best Medical Schools (Research) ranking.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/medical-schools-in-washington-dc-how-to-get-in-2026.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/medical-schools-in-washington-dc-how-to-get-in-2026.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T01:03:20.350699+00:00",
+    "topic": "Interview 'vibes' and program ranking strategy",
+    "claim_a": "Trusting one's instincts and 'vibes' during medical school interviews is important and should be taken seriously, especially with leadership [3].",
+    "claim_b": "Do not trust the vibes; rank where you want to go the most and let that be that, unless there are obvious red flags [3].",
+    "source_a": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "source_b": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T01:04:18.948159+00:00",
+    "topic": "Importance of interview 'vibes' in program ranking",
+    "claim_a": "Trusting interview vibes is a significant factor in program ranking and should be taken seriously, especially regarding leadership and program culture.",
+    "claim_b": "Do not trust interview vibes; rank programs based on personal preference and location, as other factors may lead to a mismatch between interview experience and match outcome.",
+    "source_a": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "source_b": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T01:04:29.235796+00:00",
+    "topic": "Interview 'vibes' and program ranking strategy",
+    "claim_a": "Trust the vibes during interviews and rank programs lower if something feels off, especially with leadership.",
+    "claim_b": "Don't trust the vibes; rank where you want to go the most, and adjust only for obvious red flags.",
+    "source_a": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "source_b": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T01:05:10.364842+00:00",
+    "topic": "Importance of interview 'vibes' in program ranking",
+    "claim_a": "Trusting interview 'vibes' is a significant factor in program ranking, with some individuals ranking programs lower or unranking them if leadership or program culture felt 'off' [1].",
+    "claim_b": "Don't trust the vibes; rank where you want to go the most, unless there are obvious red flags [1].",
+    "source_a": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "source_b": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T01:05:23.330874+00:00",
+    "topic": "Interview 'vibes' and program ranking strategy",
+    "claim_a": "Trusting one's instincts and 'vibes' during interviews is important for ranking programs [3].",
+    "claim_b": "Don't trust the vibes; rank where you want to go the most, adjusting only for obvious red flags [3].",
+    "source_a": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "source_b": "sources/reddit/r-medicalschool/matched-and-top-insight-i-gained-is-to-trust-the-vibes.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T05:08:29.018447+00:00",
+    "topic": "Necessity of taking Physiology before/during MCAT studying",
+    "claim_a": "Physiology is strongly recommended to be taken before or during MCAT studying [1].",
+    "claim_b": "Physiology may not be necessary to take before or during MCAT studying [1].",
+    "source_a": "sources/reddit/r-premed/would-love-to-hear-folks-thoughts-and-critics-on-my-college-pathway-ie-mcat-stud.md",
+    "source_b": "sources/reddit/r-premed/would-love-to-hear-folks-thoughts-and-critics-on-my-college-pathway-ie-mcat-stud.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T05:11:04.573480+00:00",
+    "topic": "Necessity of taking Physiology as a course",
+    "claim_a": "Physiology may not be necessary to take as a separate course, as much can be learned in Biology 1 and 2, and remaining concepts can be picked up quickly.",
+    "claim_b": "It is strongly recommended to take physiology and biochemistry before or during MCAT studying.",
+    "source_a": "sources/reddit/r-premed/would-love-to-hear-folks-thoughts-and-critics-on-my-college-pathway-ie-mcat-stud.md",
+    "source_b": "sources/reddit/r-premed/would-love-to-hear-folks-thoughts-and-critics-on-my-college-pathway-ie-mcat-stud.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T17:15:47.292151+00:00",
+    "topic": "Number of scenarios in Casper's typed vs. video response sections",
+    "claim_a": "The Casper test consists of 11 scenarios, with a typed response section and a video response section.",
+    "claim_b": "The Casper test is divided into two response sections\u2014a video response section with four scenarios and a typed response section with seven scenarios.",
+    "source_a": "sources/articles/blogs/med-school-insiders-blog/in-2026-what-medical-schools-require-casper.md",
+    "source_b": "sources/articles/blogs/med-school-insiders-blog/casper-test-faq-19-questions-answered.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T17:16:38.131894+00:00",
+    "topic": "Biology 1 course grade",
+    "claim_a": "Received a C in Biology 1 [1]",
+    "claim_b": "Received a B in Biology 1 [1]",
+    "source_a": "sources/reddit/r-premed/medical-school-application-feedback-appreciated.md",
+    "source_b": "sources/reddit/r-premed/medical-school-application-feedback-appreciated.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T17:19:00.902908+00:00",
+    "topic": "Difficulty of dating in medical school",
+    "claim_a": "Most people who think it's hard to date in medical school just have underlying anxiety about dating or do a bad job of spending their time efficiently. If you want to date, you will make time for it.",
+    "claim_b": "Dating in medicine is definitely not what it's like for most people in their 20s/30s.",
+    "source_a": "sources/reddit/r-medicalschool/how-do-you-handle-dating-in-medicine.md",
+    "source_b": "sources/reddit/r-medicalschool/how-do-you-handle-dating-in-medicine.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T17:19:00.902908+00:00",
+    "topic": "Prioritization of dating vs. studies in medical school",
+    "claim_a": "The same way you handle dating in other fields - you make time for it if it\u2019s important or you don\u2019t if it\u2019s not.",
+    "claim_b": "I don't think it's wise to invest a lot of time for that in med school --- I seen friends of mine get seriously messed up in the head because some girl is sorta and sorta not interested in them and it's a huge distraction from your studies --- gotta keep your eye on the prize and realize what the goal is",
+    "source_a": "sources/reddit/r-medicalschool/how-do-you-handle-dating-in-medicine.md",
+    "source_b": "sources/reddit/r-medicalschool/how-do-you-handle-dating-in-medicine.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T17:20:24.710554+00:00",
+    "topic": "Difficulty of dating in medical school",
+    "claim_a": "Most people who think it's hard to date in medical school just have underlying anxiety about dating or do a bad job of spending their time efficiently. If you want to date, you will make time for it.",
+    "claim_b": "Dating in medicine is definitely not what it's like for most people in their 20s/30s.",
+    "source_a": "sources/reddit/r-medicalschool/how-do-you-handle-dating-in-medicine.md",
+    "source_b": "sources/reddit/r-medicalschool/how-do-you-handle-dating-in-medicine.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T19:42:49.763263+00:00",
+    "topic": "Years of experience for Julie Gilbert",
+    "claim_a": "Julie Gilbert has over 15 years of financial aid and education debt management experience [1].",
+    "claim_b": "Julie Gilbert has over 20 years of financial aid and education debt management experience [2].",
+    "source_a": "sources/youtube/_channels/student-doctor-network/aamc-financial-aid-and-fee-assistance-program.md",
+    "source_b": "sources/youtube/_channels/student-doctor-network/financial-aid-and-fee-assistance-program-webinar-with-the-aamc.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T21:59:50.976659+00:00",
+    "topic": "Impact of undergraduate institution prestige on medical school admissions",
+    "claim_a": "The undergraduate institution attended generally has little impact on medical school acceptance.",
+    "claim_b": "Medical schools care a bit about the prestige of the institution. In general, UCs are more prestigious than CSUs, but there are exceptions.",
+    "source_a": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "source_b": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T21:59:53.736493+00:00",
+    "topic": "Benefit of away rotations for IM match",
+    "claim_a": "Away rotations can significantly improve chances of matching at top programs and are crucial for certain scenarios.",
+    "claim_b": "Away rotations have minimal benefit if specific geographic or program preferences are not strong, and can be expensive.",
+    "source_a": "sources/reddit/r-medicalschool/newly-matched-im-folks-did-you-do-any-away-rotations.md",
+    "source_b": "sources/reddit/r-medicalschool/newly-matched-im-folks-did-you-do-any-away-rotations.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T21:59:53.736493+00:00",
+    "topic": "Necessity of away rotations for matching at top choice programs",
+    "claim_a": "Away rotations can be essential for matching at a top choice program, especially if an initial rejection occurred.",
+    "claim_b": "One student matched at their top choice without doing any away rotations.",
+    "source_a": "sources/reddit/r-medicalschool/newly-matched-im-folks-did-you-do-any-away-rotations.md",
+    "source_b": "sources/reddit/r-medicalschool/newly-matched-im-folks-did-you-do-any-away-rotations.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T21:59:53.736493+00:00",
+    "topic": "Requirement of away rotations for IM",
+    "claim_a": "Away rotations are not needed for IM.",
+    "claim_b": "Away rotations can be beneficial for improving odds at a top choice program, especially with a 'mid' application.",
+    "source_a": "sources/reddit/r-medicalschool/newly-matched-im-folks-did-you-do-any-away-rotations.md",
+    "source_b": "sources/reddit/r-medicalschool/newly-matched-im-folks-did-you-do-any-away-rotations.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:09.141341+00:00",
+    "topic": "Requirement/Preference for Committee Letters",
+    "claim_a": "Some medical schools consider it a red flag if an applicant does not obtain a committee letter when their school offers one.",
+    "claim_b": "There are individuals who got accepted without a committee letter, and it is not a major red flag to not have one if your school offers it.",
+    "source_a": "sources/reddit/r-premed/is-a-committee-letter-worth-it-help-needed.md",
+    "source_b": "sources/reddit/r-premed/is-a-committee-letter-worth-it-help-needed.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:09.141341+00:00",
+    "topic": "Impact of Undergraduate Institution Prestige",
+    "claim_a": "The undergraduate institution attended generally has little impact on medical school acceptance.",
+    "claim_b": "Medical schools care a bit about the prestige of the institution, and UCs are generally more prestigious than CSUs.",
+    "source_a": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "source_b": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:17.601678+00:00",
+    "topic": "GPA and MCAT reporting metrics",
+    "claim_a": "MSAR reports median GPA and MCAT.",
+    "claim_b": "Many schools report mean GPA and MCAT.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:17.601678+00:00",
+    "topic": "Applicant pool data reported",
+    "claim_a": "MSAR's default setting is 'all accepted applicants'.",
+    "claim_b": "Schools typically report data on students entering the first-year class.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:32.787650+00:00",
+    "topic": "GPA and MCAT reporting metric",
+    "claim_a": "MSAR reports median GPA and MCAT.",
+    "claim_b": "Many schools report mean GPA and MCAT.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:32.787650+00:00",
+    "topic": "Population for reported GPA and MCAT data",
+    "claim_a": "MSAR reports median GPA and MCAT.",
+    "claim_b": "Schools typically report data on students entering the first-year class (i.e., matriculating students).",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:32.787650+00:00",
+    "topic": "Population for reported GPA and MCAT data",
+    "claim_a": "The default MSAR setting is \u2018all accepted applicants.\u2019",
+    "claim_b": "Schools typically report data on students entering the first-year class (i.e., matriculating students).",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "source_b": "sources/articles/blogs/shemmassian-consulting/average-gpa-and-mcat-score-for-every-medical-school-2026.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:46.742279+00:00",
+    "topic": "Importance of undergraduate institution prestige in medical school admissions",
+    "claim_a": "The undergraduate institution's prestige plays a role in medical school admissions, but it is neither the most nor the least significant factor.",
+    "claim_b": "The undergraduate institution does not matter for medical school admissions, and attending a CSU over a UC will not be a significant disadvantage.",
+    "source_a": "sources/articles/blogs/shemmassian-consulting/does-undergrad-prestige-matter-for-med-school.md",
+    "source_b": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:00:46.742279+00:00",
+    "topic": "Research opportunities at CSUs vs. UCs",
+    "claim_a": "It can be harder to secure research experience at CSUs compared to UCs because UCs tend to have more academic PhD programs.",
+    "claim_b": "A summer 10-week research program at a CSU was considered a benefit for an applicant.",
+    "source_a": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "source_b": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:01:06.889080+00:00",
+    "topic": "Impact of undergraduate institution type (CSU vs. UC) on medical school admissions",
+    "claim_a": "Medical schools have a 'personal bias' against CSU students, advising to attend a UC instead.",
+    "claim_b": "The undergraduate institution does not matter for medical school admissions, as long as it is a legitimate university.",
+    "source_a": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "source_b": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:01:06.889080+00:00",
+    "topic": "Impact of undergraduate institution prestige on medical school admissions",
+    "claim_a": "Medical schools care somewhat about the prestige of the undergraduate institution, with UCs generally being more prestigious than CSUs.",
+    "claim_b": "The undergraduate institution does not matter for medical school admissions, as long as it is a legitimate university.",
+    "source_a": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "source_b": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "resolved": false
+  },
+  {
+    "date": "2026-03-22T22:01:52.632657+00:00",
+    "topic": "Impact of undergraduate institution prestige on medical school admissions",
+    "claim_a": "The undergraduate institution attended does not significantly impact medical school acceptance.",
+    "claim_b": "Medical schools care a bit about the prestige of the institution, and in general, UCs are more prestigious than CSUs.",
+    "source_a": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "source_b": "sources/reddit/r-premed/doctor-says-dont-go-to-a-csu.md",
+    "resolved": false
+  }
+]

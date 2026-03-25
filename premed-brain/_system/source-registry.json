@@ -1,0 +1,162 @@
+{
+  "youtube": {
+    "tier1": [
+      {
+        "name": "Michael Minh Le",
+        "channel_id": "UCLef5HUgY8QWDe9ZxFEklDw",
+        "folder": "sources/youtube/_channels/michael-minh-le",
+        "tags": ["admissions", "personal-statement", "strategy"]
+      },
+      {
+        "name": "Kevin Jubbal",
+        "channel_id": "UC8KZzzSLN6r0jbPJvWC5f9g",
+        "folder": "sources/youtube/_channels/kevin-jubbal",
+        "tags": ["admissions", "lifestyle", "study-tips"]
+      },
+      {
+        "name": "Med School Insiders",
+        "channel_id": "UC3VWbWk8qDBiF0741izgpQg",
+        "folder": "sources/youtube/_channels/med-school-insiders",
+        "tags": ["admissions", "mcat", "school-selection"]
+      }
+    ]
+  },
+  "reddit": {
+    "subreddits": [
+      {
+        "name": "r/premed",
+        "url": "https://www.reddit.com/r/premed",
+        "folder": "sources/reddit/r-premed",
+        "sort": "hot",
+        "tags": ["admissions", "applications", "community"]
+      },
+      {
+        "name": "r/Mcat",
+        "url": "https://www.reddit.com/r/Mcat",
+        "folder": "sources/reddit/r-mcat",
+        "sort": "hot",
+        "tags": ["mcat", "study-strategies", "resources"]
+      },
+      {
+        "name": "r/medicalschool",
+        "url": "https://www.reddit.com/r/medicalschool",
+        "folder": "sources/reddit/r-medicalschool",
+        "sort": "hot",
+        "tags": ["medical-school", "clinical-experience", "residency"]
+      },
+      {
+        "name": "r/medicalschoolanki",
+        "url": "https://www.reddit.com/r/medicalschoolanki",
+        "folder": "sources/reddit/r-medicalschoolanki",
+        "sort": "hot",
+        "tags": ["study-strategies", "anki", "resources"]
+      }
+    ],
+    "megathreads": [
+      {
+        "subreddit": "premed",
+        "description": "r/premed top threads of all time — clinical experience, school lists, application advice",
+        "folder": "sources/reddit/r-premed",
+        "tags": ["admissions", "applications", "clinical-experience"]
+      },
+      {
+        "subreddit": "Mcat",
+        "description": "r/Mcat top threads — study plans, score breakdowns, resource guides",
+        "folder": "sources/reddit/r-mcat",
+        "tags": ["mcat", "study-strategies", "resources"]
+      },
+      {
+        "subreddit": "premed",
+        "description": "r/premed search — mental health tech, substance abuse, pediatric clinical",
+        "folder": "sources/reddit/r-premed",
+        "tags": ["clinical-experience", "mental-health", "substance-abuse", "pediatrics"],
+        "search_queries": [
+          "mental health technician",
+          "psych tech",
+          "substance abuse clinical",
+          "addiction recovery volunteer",
+          "pediatric volunteering",
+          "child life volunteer",
+          "clinical experience advice",
+          "best clinical hours",
+          "scribing vs volunteering",
+          "hospice volunteer",
+          "behavioral health",
+          "MAT clinic"
+        ]
+      }
+    ]
+  },
+  "articles": {
+    "blogs": [
+      {
+        "name": "Shemmassian Consulting",
+        "url": "https://www.shemmassianconsulting.com/blog",
+        "folder": "sources/articles/blogs",
+        "tags": ["admissions", "strategy", "personal-statement"]
+      },
+      {
+        "name": "Med School Insiders Blog",
+        "url": "https://medschoolinsiders.com/blog",
+        "folder": "sources/articles/blogs",
+        "tags": ["admissions", "mcat", "school-profiles"]
+      }
+    ]
+  },
+  "pdfs": {
+    "sources": [
+      {
+        "name": "AAMC Official Reports",
+        "search_queries": [
+          "AAMC medical school admission requirements filetype:pdf",
+          "AAMC MCAT data report filetype:pdf",
+          "AAMC holistic review guide filetype:pdf",
+          "AAMC competencies entering medical students filetype:pdf",
+          "AAMC applicant matriculant data filetype:pdf"
+        ],
+        "folder": "sources/pdfs",
+        "tags": ["admissions-data", "mcat", "official", "aamc"]
+      },
+      {
+        "name": "School Admissions Guides",
+        "search_queries": [
+          "Northwestern Feinberg medical school admissions guide filetype:pdf",
+          "Stanford medical school admissions handbook filetype:pdf",
+          "UCSF medical school admissions filetype:pdf",
+          "Vanderbilt medical school admissions requirements filetype:pdf",
+          "Yale medical school admissions guide filetype:pdf"
+        ],
+        "folder": "sources/pdfs",
+        "tags": ["school-profiles", "admissions-strategy", "T20"]
+      },
+      {
+        "name": "Pre-Health Advising Resources",
+        "search_queries": [
+          "Harvard pre-med advising guide filetype:pdf",
+          "Stanford pre-health handbook filetype:pdf",
+          "MIT pre-medical advising filetype:pdf",
+          "pre-medical school application timeline filetype:pdf"
+        ],
+        "folder": "sources/pdfs",
+        "tags": ["timeline", "advising", "pre-med-resources"]
+      },
+      {
+        "name": "Academic Research on Admissions",
+        "search_queries": [
+          "medical school admissions predictors research filetype:pdf",
+          "MCAT validity study filetype:pdf",
+          "holistic admissions medical school research filetype:pdf",
+          "medical school diversity admissions filetype:pdf"
+        ],
+        "folder": "sources/pdfs",
+        "tags": ["academic-research", "admissions-data", "evidence-based"]
+      }
+    ]
+  },
+  "settings": {
+    "dedup_db": "_system/dedup.db",
+    "check_interval_hours": 24,
+    "reddit_delay_seconds": 2,
+    "max_items_per_scan": 25
+  }
+}
